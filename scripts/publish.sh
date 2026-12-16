@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 
 python3 scripts/build_manifest.py
 
-git add -A data index.html scripts README.md .nojekyll .gitignore 2>/dev/null || git add -A
+git add -A   # .deploy/ 等敏感文件已在 .gitignore 中排除
 if git diff --cached --quiet; then
   echo "没有新变化,无需提交。"
 else
