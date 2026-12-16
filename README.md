@@ -51,11 +51,17 @@ python3 -m http.server 8000
 
 ## 每日同步
 
-定时任务每天早上检索新闻,写入 `data/briefs/当天日期.json`,然后运行:
+1. 云端定时任务每天早上检索新闻,把当天的 `data/briefs/YYYY-MM-DD.json` 写进这个文件夹(需要 Mac 开机、Claude 桌面应用在运行)。
+2. Mac 上的后台任务发现新文件后自动运行 `scripts/publish.sh`:校验数据、重建索引、提交并用你自己的 git 登录推送。
+
+安装后台任务(只需一次,在 Mac 终端里):
 
 ```bash
-bash scripts/publish.sh
+cd ~/Documents/badcoin/information
+bash scripts/install-autopush.sh
 ```
 
-自动推送需要在 `.deploy/github-token` 放一个 GitHub 细粒度令牌(只授权本仓库的 Contents 读写)。
-这个目录已在 `.gitignore` 里,不会被提交。在自己电脑终端里手动运行时,没有令牌也会用 SSH 推送。
+查看日志:`tail ~/Library/Logs/ai-daily-publish.log`。
+如果日志里出现 `Operation not permitted`,是 macOS 拦住了后台程序读取「文稿」文件夹:到「系统设置 → 隐私与安全性 → 完全磁盘访问权限」里加入 `/bin/bash`,或把仓库移出「文稿」。
+
+手动发布:`bash scripts/publish.sh`。
