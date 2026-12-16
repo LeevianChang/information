@@ -32,6 +32,7 @@ python3 -m http.server 8000
 {
   "date": "2026-12-15",
   "summary": "今日要点,2–3 句",
+  "highlights": ["要点一,一句话", "要点二", "..."],   // 页面上竖着逐条显示,3–6 条
   "sections": [
     {
       "id": "news",            // news | models | research

@@ -1,6 +1,13 @@
 {
   "date": "2026-12-15",
   "summary": "过去24小时的主线是“AI直接操作电脑与替人办事”:OpenAI推出Mac实时操控模式Skydive,DeepSeek的Flash模型新增桌面控制,谷歌重做Gemini智能体并免费推出。与此同时监管明显提速:英国CMA对Meta下达WhatsApp临时禁令,美国两党参议员提出法案,拟授权商务部暂停前沿模型发布。",
+  "highlights": [
+    "OpenAI 推出 Skydive,在 Mac 上用语音或文字实时操控电脑",
+    "DeepSeek V4.1-Flash 新增桌面控制,API 价格不变",
+    "谷歌重做 Gemini 个人智能体并免费推出,欧洲暂未上线",
+    "英国 CMA 下令 Meta 继续向第三方 AI 智能体开放 WhatsApp",
+    "美国两党法案拟授权商务部临时叫停前沿模型发布"
+  ],
   "sections": [
     {
       "id": "news",
@@ -9,19 +16,35 @@
         {
           "title": "Cloudflare签下逾86亿美元的7年AI算力大单",
           "body": "Cloudflare宣布与一家未具名的美国AI公司签约,其中79亿美元用于CPU计算基础设施,另有超过7.5亿美元的云服务预付额度。这说明AI智能体的大规模运行正在拉动对通用CPU算力的需求,不只是GPU。",
-          "sources": [{"label": "Cloudflare 8-K 公告", "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"}]
+          "sources": [
+            {
+              "label": "Cloudflare 8-K 公告",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+            }
+          ]
         },
         {
           "title": "英国CMA强制Meta保持WhatsApp对第三方AI智能体开放",
           "body": "CMA于12月14日下达临时措施,要求Meta按12月9日立案前的条款,继续允许竞争对手的AI智能体在WhatsApp上运行。同一天,Meta开始在多数国家切断Instinct等第三方助手的接入。监管机构正试图在智能体市场格局固化前,防止平台方偏袒自家产品Muse。",
-          "sources": [{"label": "The Next Web", "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"}]
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+            }
+          ]
         },
         {
           "title": "美国两党参议员提出《前沿模型可见性法案》",
           "body": "法案要求大型闭源模型开发商定期向商务部报告安全措施,出现重大国家安全事件时72小时内通报;商务部可审查模型,并下达临时停止令暂停测试或发布,但不涉及开源权重模型。支持者认为这给了监管快速应对工具,批评者担心商务部会借此“挑选赢家”。",
           "sources": [
-            {"label": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html"},
-            {"label": "Reason(批评观点)", "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"}
+            {
+              "label": "Yahoo News",
+              "url": "https://www.yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html"
+            },
+            {
+              "label": "Reason(批评观点)",
+              "url": "https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/"
+            }
           ]
         }
       ]
@@ -34,30 +57,56 @@
           "title": "OpenAI推出Skydive:用语音或文字实时操控Mac",
           "body": "ChatGPT Mac应用中的新模式,不再逐张截图,而是持续读取桌面实时视频流,然后点击、输入、切换应用。OpenAI称其比原有电脑操控功能快17到26倍,底层模型为GPT-6.1 Terra。",
           "note": "目前不向欧洲经济区、英国和瑞士的Pro用户开放;Business Premium用户全球可用。",
-          "sources": [{"label": "OpenAI", "url": "https://openai.com/index/meet-skydive/"}]
+          "sources": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ]
         },
         {
           "title": "谷歌重做Gemini个人智能体,免费推出",
           "body": "新版Gemini智能体可每天推送日程与重要邮件摘要,替用户致电商家、监控价格,在美国还能在设定预算内通过Google Pay下单。首批上线美国、加拿大、澳大利亚和韩国,直接对标Meta的Muse和OpenAI的Dots。",
-          "sources": [{"label": "Pollar", "url": "https://pollar.news/en/event/gemini-agent-rolls-out-free"}]
+          "sources": [
+            {
+              "label": "Pollar",
+              "url": "https://pollar.news/en/event/gemini-agent-rolls-out-free"
+            }
+          ]
         },
         {
           "title": "DeepSeek发布V4.1-Flash-1214:新增桌面控制,价格不变",
           "body": "更新后的模型可并行调用多个工具,并首次正式支持操作桌面应用。DeepSeek公布OSWorld V2.1从74.9升至83.3,Terminal-Bench 4.1从39.2升至61.1,API名称和价格不变。低价模型进入电脑操控赛道,会进一步压低智能体的使用成本。",
           "sources": [
-            {"label": "The Decoder", "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"},
-            {"label": "Hugging Face 模型卡", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"}
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+            },
+            {
+              "label": "Hugging Face 模型卡",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+            }
           ]
         },
         {
           "title": "可灵Kling 4.5 Preview:单次生成最长45秒视频",
           "body": "单次生成时长从30秒提升到45秒,同时生成配乐、人声和口型同步;新增480p草稿模式,可先低成本试错再渲染1080p成片。一段完整情节无需再拼接多个片段。",
-          "sources": [{"label": "Media OutReach 新闻稿", "url": "https://www.zawya.com/en/press-release/asia-press-releases/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators-2942062"}]
+          "sources": [
+            {
+              "label": "Media OutReach 新闻稿",
+              "url": "https://www.zawya.com/en/press-release/asia-press-releases/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators-2942062"
+            }
+          ]
         },
         {
           "title": "苹果发布macOS 27.3:Siri AI扩展,Apple Intelligence首次进入中国",
           "body": "Siri AI新增繁体中文等语言,并能对大批邮件、消息、照片和文件一次性执行操作。Apple Intelligence首次在中国上线(不含Siri AI),系统还新增了针对第三方AI智能体的权限控制。",
-          "sources": [{"label": "9to5Mac", "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/"}]
+          "sources": [
+            {
+              "label": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/"
+            }
+          ]
         }
       ]
     },
@@ -69,13 +118,23 @@
           "title": "微软ToolVisor:让智能体“预演”写操作而不改动线上数据",
           "body": "通过虚拟化工具接口,把智能体的写操作暂存在私有日志中,后续读取能看到这些假定的变化。已用于微软Copilot Tuning,覆盖713个工具;配合树搜索,AutomationBench的pass@1从48.6%升至77.0%。",
           "note": "arXiv 12月14日批次,略超24小时窗口。",
-          "sources": [{"label": "arXiv 2612.17637", "url": "https://arxiv.org/abs/2612.17637"}]
+          "sources": [
+            {
+              "label": "arXiv 2612.17637",
+              "url": "https://arxiv.org/abs/2612.17637"
+            }
+          ]
         },
         {
           "title": "SwingState基准:AI预测选举仍不如预测市场",
           "body": "7个模型在2026年美国中期选举前五周预测506场选举,Polymarket价格优于所有AI智能体。主要问题是智能体过早停止检索,强制多搜一次误差就明显下降。论文公开了12万余条预测和检索记录。",
           "note": "arXiv 12月14日批次,略超24小时窗口。",
-          "sources": [{"label": "arXiv 2612.17741", "url": "https://arxiv.org/abs/2612.17741"}]
+          "sources": [
+            {
+              "label": "arXiv 2612.17741",
+              "url": "https://arxiv.org/abs/2612.17741"
+            }
+          ]
         }
       ]
     }

@@ -28,8 +28,11 @@ def validate(path):
     date = data.get("date", "")
     if not DATE_RE.match(date) or path.stem != date:
         fail(path, "date 字段必须是 YYYY-MM-DD,且与文件名一致")
-    if not str(data.get("summary", "")).strip():
-        fail(path, "缺少 summary(今日要点)")
+    hl = data.get("highlights")
+    if hl is not None and (not isinstance(hl, list) or not all(isinstance(x, str) and x.strip() for x in hl)):
+        fail(path, "highlights 必须是非空字符串组成的数组")
+    if not str(data.get("summary", "")).strip() and not hl:
+        fail(path, "缺少 summary 或 highlights(今日要点)")
     sections = data.get("sections")
     if not isinstance(sections, list) or not sections:
         fail(path, "sections 必须是非空数组")
@@ -48,7 +51,7 @@ def validate(path):
         fail(path, "没有任何条目")
     return {
         "date": date,
-        "summary": data["summary"],
+        "summary": data.get("summary") or ";".join(hl),
         "count": count,
         "lead": sections[0]["items"][0]["title"] if sections[0].get("items") else "",
     }
