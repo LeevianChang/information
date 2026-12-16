@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每天早上更新的中文 AI 前沿日报:新闻动态、模型与产品、技术与研究。">
+<meta name="theme-color" content="#EDF1F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1524" media="(prefers-color-scheme: dark)">
+<title>AI 前沿日报</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDF1F6; --ink:#15233F; --muted:#5B6B85; --rule:#D3DCE8; --lift:#F7F9FC;
+  --news:#2F5BEA; --models:#0E8F7E; --research:#7148D4; --sun:#F3B23A;
+  --lead-bg:#15233F; --lead-ink:#EEF3FB;
+  --sans:"Noto Sans SC",system-ui,-apple-system,"PingFang SC",sans-serif;
+  --serif:"Noto Serif SC","Songti SC",serif;
+  --num:"Bricolage Grotesque",var(--sans);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E1524; --ink:#E4EAF4; --muted:#93A2BC; --rule:#243150; --lift:#141D30;
+    --news:#7C9BFF; --models:#3CC7B1; --research:#A98BFF; --sun:#F3B23A;
+    --lead-bg:#1C2843; --lead-ink:#EEF3FB;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E1524; --ink:#E4EAF4; --muted:#93A2BC; --rule:#243150; --lift:#141D30;
+  --news:#7C9BFF; --models:#3CC7B1; --research:#A98BFF; --sun:#F3B23A;
+  --lead-bg:#1C2843; --lead-ink:#EEF3FB;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+  padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--news);outline-offset:3px;border-radius:4px}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+
+/* 刊头:撕页日历 */
+.mast{padding:28px 0 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.stamp{display:flex;align-items:flex-end;gap:14px;perspective:600px}
+.day{font-family:var(--num);font-weight:800;font-size:112px;line-height:.78;letter-spacing:-.04em;
+  font-variant-numeric:tabular-nums;transform-origin:50% 0;display:inline-block}
+.day.flip{animation:tear .5s cubic-bezier(.3,.7,.2,1)}
+@keyframes tear{0%{transform:rotateX(70deg);opacity:0}100%{transform:none;opacity:1}}
+.stamp-meta{display:flex;flex-direction:column;line-height:1.35;padding-bottom:4px}
+.stamp-meta b{font-size:20px;font-weight:700}
+.stamp-meta span{color:var(--muted);font-size:14px}
+.brand{text-align:right;line-height:1.3;white-space:nowrap;flex:0 0 auto}
+.brand h1{margin:0;font-family:var(--serif);font-size:19px;font-weight:700}
+.brand small{color:var(--muted);font-size:12px}
+.theme-btn{margin-top:6px;background:none;border:1px solid var(--rule);color:var(--muted);font:inherit;font-size:12px;
+  padding:2px 10px;border-radius:999px;cursor:pointer}
+
+/* 日期条 */
+.dates{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 16px 14px;margin:0 -16px;
+  scrollbar-width:none}
+.dates::-webkit-scrollbar{display:none}
+.date-btn{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--rule);background:var(--lift);color:var(--ink);
+  border-radius:10px;padding:6px 12px 7px;font:inherit;cursor:pointer;text-align:left;line-height:1.25;min-width:66px}
+.date-btn .d{display:block;font-family:var(--num);font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.date-btn .w{font-size:12px;color:var(--muted)}
+.date-btn[aria-current="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.date-btn[aria-current="true"] .w{color:inherit;opacity:.75}
+.date-btn .new{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sun);margin-left:5px;vertical-align:3px}
+
+/* 今日要点 */
+.lead{background:var(--lead-bg);color:var(--lead-ink);border-radius:18px;padding:20px 20px 22px;margin:4px 0 6px}
+.lead h2{margin:0 0 8px;font-size:14px;font-weight:500;opacity:.75}
+.lead p{margin:0;font-size:17px;line-height:1.8;font-weight:400}
+.lead .count{margin-top:14px;display:flex;gap:16px;font-size:13px;opacity:.85;flex-wrap:wrap}
+.lead .count i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;font-style:normal}
+
+/* 栏目筛选 */
+.filters{position:sticky;top:0;z-index:5;background:var(--paper);display:flex;gap:6px;padding:12px 16px;margin:0 -16px;
+  overflow-x:auto;scrollbar-width:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.filters.stuck{border-bottom-color:var(--rule)}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--rule);background:transparent;color:var(--ink);font:inherit;font-size:14px;
+  padding:5px 13px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--c,var(--ink));background:var(--c,var(--ink));color:#fff}
+.chip[data-sec="all"][aria-pressed="true"]{color:var(--paper)}
+
+/* 条目 */
+.sec{margin-top:22px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 4px;font-size:15px;font-weight:700;color:var(--c)}
+.sec-h span{font-weight:400;color:var(--muted);font-size:13px}
+.item{position:relative;padding:16px 0 18px 18px;border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:0}
+.item::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:var(--c)}
+.item h3{margin:0 0 6px;font-family:var(--serif);font-size:18px;line-height:1.5;font-weight:700}
+.item p{margin:0;color:var(--ink);opacity:.9}
+.note{margin-top:10px;font-size:14px;line-height:1.6;color:var(--muted);background:var(--lift);border-radius:8px;padding:8px 10px}
+.srcs{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.srcs a{font-size:13px;text-decoration:none;color:var(--c);border:1px solid currentColor;border-radius:6px;padding:1px 8px;
+  line-height:1.7;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srcs a:hover{background:var(--lift)}
+
+.state{padding:48px 0;color:var(--muted);text-align:center}
+.state b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+footer{margin:40px 0 32px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px;line-height:1.7}
+footer a{color:var(--muted)}
+@media (max-width:380px){.day{font-size:88px}.lead p{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.day.flip{animation:none}.filters{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="stamp" aria-live="polite">
+      <span class="day" id="day">--</span>
+      <div class="stamp-meta"><b id="month">&nbsp;</b><span id="weekday">&nbsp;</span></div>
+    </div>
+    <div class="brand">
+      <h1>AI 前沿日报</h1>
+      <small>每天早上更新</small><br>
+      <button class="theme-btn" id="themeBtn" type="button">深色</button>
+    </div>
+  </header>
+
+  <nav class="dates" id="dates" aria-label="选择日期"></nav>
+
+  <div id="view"><div class="state">正在加载…</div></div>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const SECTIONS = {
+  news:     { name: "新闻动态",   color: "var(--news)" },
+  models:   { name: "模型与产品", color: "var(--models)" },
+  research: { name: "技术与研究", color: "var(--research)" },
+};
+const WEEK = ["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
+const WEEK_SHORT = ["周日","周一","周二","周三","周四","周五","周六"];
+const MONTH = ["一月","二月","三月","四月","五月","六月","七月","八月","九月","十月","十一月","十二月"];
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const parse = (d) => { const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd); };
+
+let manifest = [];
+let filter = "all";
+const cache = {};
+
+/* 主题切换:跟随系统,手动选择记在本机 */
+function store(k, v){ try { v === undefined ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch(e){} }
+function read(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+function applyTheme(t){
+  if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
+  const dark = t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  $("#themeBtn").textContent = dark ? "浅色" : "深色";
+}
+applyTheme(read("theme"));
+$("#themeBtn").onclick = () => {
+  const dark = document.documentElement.dataset.theme
+    ? document.documentElement.dataset.theme === "dark"
+    : matchMedia("(prefers-color-scheme: dark)").matches;
+  const next = dark ? "light" : "dark";
+  store("theme", next); applyTheme(next);
+};
+
+function renderStamp(date){
+  const d = parse(date);
+  const day = $("#day");
+  day.textContent = d.getDate();
+  day.classList.remove("flip"); void day.offsetWidth; day.classList.add("flip");
+  $("#month").textContent = `${MONTH[d.getMonth()]} ${d.getFullYear()}`;
+  $("#weekday").textContent = WEEK[d.getDay()];
+}
+
+function renderDates(current){
+  const latest = manifest[0]?.date;
+  $("#dates").innerHTML = manifest.map(b => {
+    const d = parse(b.date);
+    return `<button class="date-btn" type="button" data-date="${b.date}" aria-current="${b.date === current}">
+      <span class="d">${d.getMonth()+1}/${d.getDate()}${b.date === latest ? '<span class="new" title="最新一期"></span>' : ""}</span>
+      <span class="w">${WEEK_SHORT[d.getDay()]} · ${b.count} 条</span></button>`;
+  }).join("");
+  const cur = $(`.date-btn[aria-current="true"]`);
+  if (cur) cur.scrollIntoView({ block: "nearest", inline: "nearest" });
+}
+
+function renderBrief(b){
+  const counts = b.sections.map(s => ({ id: s.id, n: (s.items || []).length }));
+  const total = counts.reduce((a, c) => a + c.n, 0);
+  const chips = [`<button class="chip" type="button" data-sec="all" aria-pressed="${filter==="all"}">全部 ${total}</button>`]
+    .concat(counts.filter(c => c.n).map(c =>
+      `<button class="chip" type="button" data-sec="${c.id}" style="--c:${SECTIONS[c.id].color}" aria-pressed="${filter===c.id}">${SECTIONS[c.id].name} ${c.n}</button>`));
+
+  const body = b.sections.filter(s => (s.items||[]).length && (filter === "all" || filter === s.id)).map(s => {
+    const meta = SECTIONS[s.id];
+    return `<section class="sec" style="--c:${meta.color}" aria-labelledby="h-${s.id}">
+      <h2 class="sec-h" id="h-${s.id}">${meta.name}<span>${s.items.length} 条</span></h2>
+      ${s.items.map(it => `<article class="item">
+        <h3>${esc(it.title)}</h3>
+        <p>${esc(it.body)}</p>
+        ${it.note ? `<div class="note">${esc(it.note)}</div>` : ""}
+        ${(it.sources||[]).length ? `<div class="srcs">${it.sources.map(src =>
+          `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.label || new URL(src.url).hostname)}</a>`).join("")}</div>` : ""}
+      </article>`).join("")}
+    </section>`;
+  }).join("");
+
+  $("#view").innerHTML = `
+    <section class="lead" aria-label="今日要点">
+      <h2>今日要点</h2>
+      <p>${esc(b.summary)}</p>
+      <div class="count">${counts.filter(c=>c.n).map(c =>
+        `<span><i style="background:${SECTIONS[c.id].color}"></i>${SECTIONS[c.id].name} ${c.n}</span>`).join("")}</div>
+    </section>
+    <nav class="filters" id="filters" aria-label="按栏目筛选">${chips.join("")}</nav>
+    ${body}`;
+
+  $("#filters").onclick = (e) => {
+    const btn = e.target.closest(".chip"); if (!btn) return;
+    filter = btn.dataset.sec; renderBrief(b);
+    const f = $("#filters"); if (f.getBoundingClientRect().top <= 0) f.scrollIntoView();
+  };
+  watchSticky();
+}
+
+function watchSticky(){
+  const f = $("#filters"); if (!f) return;
+  const io = new IntersectionObserver(([e]) => f.classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1] });
+  f.style.top = "-1px"; io.observe(f);
+}
+
+async function load(date){
+  renderStamp(date); renderDates(date);
+  if (!cache[date]) {
+    $("#view").innerHTML = `<div class="state">正在加载 ${date}…</div>`;
+    try {
+      const r = await fetch(`data/briefs/${date}.json`, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      cache[date] = await r.json();
+    } catch (e) {
+      $("#view").innerHTML = `<div class="state"><b>${date} 这一期没有找到</b>请从上方选择其他日期。</div>`;
+      return;
+    }
+  }
+  renderBrief(cache[date]);
+}
+
+function route(){
+  const want = decodeURIComponent(location.hash.slice(1));
+  const date = manifest.some(b => b.date === want) ? want : manifest[0]?.date;
+  if (date) load(date);
+}
+
+$("#dates").onclick = (e) => {
+  const btn = e.target.closest(".date-btn"); if (!btn) return;
+  filter = "all";
+  location.hash = btn.dataset.date;
+  scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+};
+addEventListener("hashchange", route);
+
+(async () => {
+  try {
+    const r = await fetch("data/manifest.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error(r.status);
+    manifest = (await r.json()).briefs || [];
+  } catch (e) {
+    $("#view").innerHTML = location.protocol === "file:"
+      ? `<div class="state"><b>直接双击打开时无法读取数据</b>请在项目目录运行 python3 -m http.server,然后访问 http://localhost:8000</div>`
+      : `<div class="state"><b>日报索引加载失败</b>请检查网络后刷新页面。</div>`;
+    return;
+  }
+  if (!manifest.length) {
+    $("#view").innerHTML = `<div class="state"><b>还没有日报</b>第一期会在下次定时同步后出现。</div>`;
+    return;
+  }
+  $("#foot").innerHTML = `共 ${manifest.length} 期 · 最新 ${manifest[0].date}<br>
+    内容由 AI 每日检索整理,每条均附原始来源,请以原文为准。`;
+  route();
+})();
+</script>
+</body>
+</html>
