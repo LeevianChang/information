@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-16",
+  "summary": "12月16日的AI动态主要集中在安全领域:谷歌向合作伙伴推出首个专用网络安全前沿模型 Titanium,Allstate 在提交给美国证监会的文件中称其停摆源于AI驱动的网络攻击,Anthropic、OpenAI 和 Meta 首次联合披露一起俄罗斯欺骗性招募行动。产品方面,谷歌发布新语音模型 Gemini Live 1 和全双工模型 Live Duplex 1;研究方面,Anthropic 最新经济指数显示,AI 渗透度高的行业生产率增长明显更快。",
+  "highlights": [
+    "谷歌推出网络安全前沿模型Titanium,仅限合作伙伴",
+    "三大AI公司首次联合披露俄方欺骗性招募网络",
+    "Allstate向SEC确认停摆源于AI驱动的网络攻击",
+    "谷歌发布语音新模型Gemini Live 1",
+    "Anthropic经济指数:AI高渗透行业生产率领先",
+    "Cyera融资10亿美元,AI智能体安全赛道升温"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "Anthropic、OpenAI、Meta 首次联合披露俄罗斯欺骗性招募行动",
+          "body": "三家公司把一起针对非洲、拉美等地经济困难男性的招募骗局归到莫斯科的 Skala Technologies 名下:对方借助多种AI工具,以“非战斗岗位”为诱饵,把人引向俄军服役。相关账号已被封禁。这是头部AI实验室第一次就同一威胁发布联合报告。",
+          "sources": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+            },
+            {
+              "label": "Semafor",
+              "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+            }
+          ]
+        },
+        {
+          "title": "Allstate 向美国证监会确认:感恩节前后的停摆源于AI驱动的网络攻击",
+          "body": "美国保险公司 Allstate 在 8-K 文件中表示,自11月18日起发现的可疑活动“现被认为是AI驱动的网络攻击”,公司因此主动下线系统,导致客服和销售中断。这是大型上市公司较早一例正式披露AI驱动入侵的案例。",
+          "sources": [
+            {
+              "label": "SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+            }
+          ]
+        },
+        {
+          "title": "谷歌与FTC达成10亿美元和解,允许中小学关闭搜索中的AI功能",
+          "body": "谷歌宣布,K-12 学校管理员可以选用不带 AI 概览、AI 模式和 Google Lens 的搜索版本,家长端也将获得类似控制。谷歌此前一直称AI与搜索无法拆分,这次等于让步。",
+          "note": "目前针对美国学校,未提及欧洲",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+            }
+          ]
+        },
+        {
+          "title": "智能体安全公司 Cyera 融资10亿美元,估值200亿美元;Ramp 融资30亿美元",
+          "body": "Cyera 主打监控和审批AI智能体行为的平台,估值从6月的120亿美元涨到200亿美元,说明“管住智能体”正在成为企业刚需。同日,财务平台 Ramp 以780亿美元估值融资30亿美元,将加大AI产品投入。",
+          "sources": [
+            {
+              "label": "TechCrunch(Cyera)",
+              "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+            },
+            {
+              "label": "TechCrunch(Ramp)",
+              "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+            }
+          ]
+        },
+        {
+          "title": "美国 TRACE 法案引发开源社区联名反对",
+          "body": "该两党法案要求 Hugging Face、GitHub 等平台对上传或下载特定AI模型的用户做实名核验,违规平台最高罚款5万美元。12月16日,AI研究者和机构发表公开信,呼吁国会保护开源和开放权重AI。",
+          "note": "法案于12月9日提出,尚未通过",
+          "sources": [
+            {
+              "label": "PYMNTS",
+              "url": "https://www.pymnts.com/news/artificial-intelligence/2026/house-ai-proposals-would-bring-bank-style-identity-checks-to-model-downloads/"
+            },
+            {
+              "label": "Congress.gov",
+              "url": "https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "谷歌发布首个专用网络安全前沿模型 Titanium",
+          "body": "Titanium 覆盖漏洞挖掘、渗透测试、补丁修复、恶意软件逆向等七类任务。谷歌称它在多项安全基准上超过 OpenAI 和 Anthropic 的同类模型,五个研究团队用它在48小时内发现了100多个零日漏洞(谷歌自述,尚未经独立验证)。",
+          "note": "仅向少数合作伙伴开放,未说明地区",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+            }
+          ]
+        },
+        {
+          "title": "谷歌推出语音模型 Gemini Live 1 和全双工模型 Live Duplex 1",
+          "body": "Gemini Live 1 已在手机端 Gemini 应用上线,支持70多种语言,能在后台处理任务的同时继续对话。Live Duplex 1 可以同时看、听、说,比如边看你画草图边点评,目前只能在 AI Studio 和 Live API 中试用。",
+          "note": "报道未说明欧洲/德国是否同步上线",
+          "sources": [
+            {
+              "label": "Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/google-gemini-live-1-voice-upgrade/"
+            }
+          ]
+        },
+        {
+          "title": "Adobe 为 Photoshop 和 Lightroom 加入“一键关闭生成式AI”开关",
+          "body": "网页版和桌面版都新增了全局开关,可以关闭全部生成式AI功能。此前《纽约时报》提醒自由摄影师注意AI改图风险,摄影师群体也一再要求这项功能。",
+          "sources": [
+            {
+              "label": "Techmeme(TechCrunch 报道)",
+              "url": "https://techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "Anthropic 经济指数12月报告:AI高渗透行业生产率增速明显领先",
+          "body": "报告估计,自2025年以来AI每年为美国劳动生产率贡献0.3–1个百分点;AI高渗透行业自2022年底以来生产率增长约20%,低渗透行业约3%。目前还没看到对工资或失业的明显影响。",
+          "sources": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 研究:安全模型能在攻击过程中实时调整漏洞利用",
+          "body": "OpenAI 展示了 GPT-6 Cyber 在攻击存在漏洞的 Web 服务器时,能边运行边调整利用方式(“动态怪异机器编程”)。这意味着过去被认为难以利用的漏洞,留给防守方打补丁的时间可能更短。",
+          "sources": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+            },
+            {
+              "label": "The Register",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare 2026年度回顾:机器人流量占六成,Claude 成请求量最大的AI智能体",
+          "body": "Cloudflare 数据显示,今年机器人占 HTML 请求的60%,在AI智能体中 Claude 的请求量位居第一。这是观察智能体在真实网络中渗透程度的一份大规模数据。",
+          "sources": [
+            {
+              "label": "Techmeme(Cloudflare 博客)",
+              "url": "https://techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
