@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "summary": "过去24小时的主线是“AI安全走向法庭与政府”:美国四州联合起诉十家AI公司、要求暂停高风险模型,微软和亚马逊加入白宫超级智能协议。与此同时,Anthropic发布数万条AI生成的生物学猜想并拿出1亿美元资助验证,《科学》杂志把AI改变数学评为年度突破;欧洲方面,Mistral发布两款新开源权重模型。",
+  "highlights": [
+    "美国四州起诉十家AI公司,要求暂停高风险模型",
+    "Anthropic发布数万条生物学猜想,出资1亿美元验证",
+    "《科学》将AI数学革命评为2026年度突破",
+    "微软、亚马逊加入白宫超级智能安全协议",
+    "Mistral发布开源权重模型Nano与Flash 5",
+    "Perplexity开源多智能体研究模型Hydra"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "美国四州联合起诉十家AI公司,要求暂停高风险模型",
+          "body": "罗得岛、肯塔基、新墨西哥和新罕布什尔四州总检察长在罗得岛联邦法院起诉OpenAI、Anthropic、谷歌、Meta、SpaceX及阿里巴巴、DeepSeek、月之暗面、智谱等公司,要求在独立验证安全之前停止训练和发布高风险AI,并设立法院认可的监督员、披露安全事故、至少拿出10%算力做安全研究。诉讼不索赔,但同时申请了针对五家美国公司的加急初步禁令;Anthropic表示支持立法要求独立评估,但不认同诉状主张。",
+          "note": "诉状于12月16日(美国时间)提交,17日起被广泛报道。",
+          "sources": [
+            {
+              "label": "罗得岛州总检察长办公室",
+              "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+            },
+            {
+              "label": "Democracy Now!",
+              "url": "https://democracynow.org/2026/12/17/headlines"
+            }
+          ]
+        },
+        {
+          "title": "微软和亚马逊加入白宫《超级智能协议》",
+          "body": "特朗普宣布允许微软和亚马逊签署9月推出的自愿性AI安全协议,签署方由谷歌、Anthropic、Meta、OpenAI、英伟达和SpaceX扩大到8家。协议承诺内部监控、外部独立审计和董事会监督,但没有强制约束力;两家公司此前未在首批名单中,这次加入让主要云厂商也进入这一自律框架。",
+          "note": "特朗普于美国时间12月16日晚发布,对应柏林时间17日凌晨。",
+          "sources": [
+            {
+              "label": "The Hill",
+              "url": "https://thehill.com/policy/technology/6287907-amazon-microsoft-sign-white-house-ai-accord/"
+            },
+            {
+              "label": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
+            }
+          ]
+        },
+        {
+          "title": "数据标注公司Mercor承认安全事件导致客户暂停项目",
+          "body": "Mercor CEO表示,一次安全事件影响了部分基础设施,24小时内已控制,部分客户暂停了少量项目做安全审查;此前有报道称谷歌、Anthropic已暂停合作,Anthropic称没有证据显示其模型或客户数据受影响。头部AI实验室高度依赖外部数据供应商,这类事件暴露了训练数据供应链的安全风险。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+            }
+          ]
+        },
+        {
+          "title": "《科学》杂志把“AI改变数学”评为2026年度突破",
+          "body": "《科学》杂志12月17日公布年度突破,授予AI对数学研究的变革性影响。这一年AI模型在多个长期未解的数学难题上给出证明或重大进展,同时也引发了“人类如何理解和核验AI证明”的讨论。",
+          "sources": [
+            {
+              "label": "新华社(英文)",
+              "url": "https://english.news.cn/northamerica/20261218/9d5d8d70a0e845dbbec22f292a5acf80/c.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "Mistral发布开源权重模型Mistral Nano与Flash 5",
+          "body": "法国Mistral推出两款从零预训练的开源权重模型:Nano约为常规前沿模型的十分之一大小,单张H100即可运行,公司称其与Claude Haiku 5.5相当;Flash 5参数4220亿,公司称与DeepSeek V4.1 Flash持平。这是欧洲厂商在开源模型上对中国对手的正面回应,对重视数据主权的欧洲企业尤其有意义。",
+          "note": "基准成绩多为公司自报;权重可下载,欧洲用户可直接使用。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            }
+          ]
+        },
+        {
+          "title": "Lovable支持用提示词构建原生iOS和安卓应用",
+          "body": "瑞典AI应用搭建平台Lovable宣布,所有订阅档位都可以用对话方式生成基于Expo/React Native的原生手机应用,并协助处理签名证书、商店信息和审核提交。“氛围编程”由此从网页扩展到应用商店分发,与Replit等对手的竞争加剧。",
+          "note": "年底前每个账户的首个手机应用免费(最多20积分)。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "Anthropic发布数万条AI生成的生物学猜想,并拿出1亿美元资助验证",
+          "body": "Anthropic称,Claude智能体团队在约两个月内产出数万条可能的新生物学发现,并以“Claude Conjectures”公开目录发布,其中4条已在自家实验室获得初步证据,包括一类新的可编程基因编辑器。学术和非营利实验室可申请每项12万美元现金加10万美元Claude额度来做实验验证,Anthropic不主张结果的知识产权;公司也承认部分猜想可能有误或早已为人所知。",
+          "sources": [
+            {
+              "label": "Fortune",
+              "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+            },
+            {
+              "label": "Claude Conjectures",
+              "url": "https://conjectures.claude.com"
+            }
+          ]
+        },
+        {
+          "title": "Perplexity开源多智能体研究模型Hydra",
+          "body": "Hydra 1 Flash是基于智谱GLM-5.3-Flash、用大规模异步多智能体强化学习训练的3210亿参数MoE模型,以MIT许可开放权重,并开源了协作框架与命令行工具。按Perplexity自报数据,在其WANDR研究基准上4个智能体协作可把得分从65.5%提升到80.6%,单智能体与Claude Opus 5.5 High持平,说明“多个智能体分工协作”可以通过训练习得。",
+          "note": "12月16日晚发布;推理和联网搜索需使用Perplexity API密钥。",
+          "sources": [
+            {
+              "label": "Perplexity 博客",
+              "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+            },
+            {
+              "label": "MarkTechPost",
+              "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/?amp=1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
