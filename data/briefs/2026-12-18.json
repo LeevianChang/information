@@ -2,11 +2,11 @@
   "date": "2026-12-18",
   "summary": "过去24小时的主线是“能看能听的实时AI”与“更便宜的主力模型”:OpenAI 推出可同时看视频的语音模型 GPT-Live-1.2,谷歌发布 Gemini Helium 取代 Hydrogen 作为主力快速模型,Thinking Machines 和 Meta 也各自开放实时交互模型。研究方面,一位清华学者借助 GPT-6.3 Astra 提出针对椭圆曲线密码的新理论攻击,让“AI参与密码分析”的讨论升温。",
   "highlights": [
-    "谷歌发布 Gemini Helium,取代 Hydrogen 成为主力快速模型",
-    "OpenAI 推出 GPT-Live-1.2,语音对话时可同时看画面",
+    "谷歌发布 Gemini Helium,取代 Hydrogen 当主力",
+    "OpenAI 推出 GPT-Live-1.2,语音对话可看画面",
     "谷歌明年1月起禁止AI智能体直接操作其广告平台",
     "Perplexity 推出可中途切换模型的编程智能体",
-    "清华学者借 GPT-6.3 Astra 提出椭圆曲线新攻击,暂不实用"
+    "清华学者借 GPT-6.3 Astra 提出椭圆曲线新攻击"
   ],
   "sections": [
     {
