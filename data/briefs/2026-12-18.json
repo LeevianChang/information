@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-18",
+  "summary": "过去24小时的主线是“能看能听的实时AI”与“更便宜的主力模型”:OpenAI 推出可同时看视频的语音模型 GPT-Live-1.2,谷歌发布 Gemini Helium 取代 Hydrogen 作为主力快速模型,Thinking Machines 和 Meta 也各自开放实时交互模型。研究方面,一位清华学者借助 GPT-6.3 Astra 提出针对椭圆曲线密码的新理论攻击,让“AI参与密码分析”的讨论升温。",
+  "highlights": [
+    "谷歌发布 Gemini Helium,取代 Hydrogen 成为主力快速模型",
+    "OpenAI 推出 GPT-Live-1.2,语音对话时可同时看画面",
+    "谷歌明年1月起禁止AI智能体直接操作其广告平台",
+    "Perplexity 推出可中途切换模型的编程智能体",
+    "清华学者借 GPT-6.3 Astra 提出椭圆曲线新攻击,暂不实用"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "谷歌将从2027年1月起禁止AI智能体直接访问其广告平台",
+          "body": "谷歌更新平台政策,未经许可不得用第三方AI智能体、自主浏览器或脚本读取或修改广告账户、广告系列和数据,需改用官方 API。这是大平台首次明确限制智能体“代人点网页”,做广告自动化的公司需要调整方案。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+            }
+          ]
+        },
+        {
+          "title": "美国芯片出口管制压力升级,波及英伟达与云服务商",
+          "body": "商务部长卢特尼克就英伟达芯片走私问题在参议院听证会上遭两党质询,参议院随后要求英伟达董事会成员和总法律顾问出席作证;据 CNBC 报道,英伟达正要求云服务商对“客户的客户”也执行出口管制审查。合规责任正从卖芯片延伸到租算力的整条链条。",
+          "note": "听证会在12月17日举行,后续进展于12月18日报道",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+            },
+            {
+              "label": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+            }
+          ]
+        },
+        {
+          "title": "阿里巴巴AI产品年化收入突破45亿美元",
+          "body": "据 The Information,阿里AI模型与应用的年化经常性收入已超过300亿元人民币,比原定财年目标提前三个月达成,主要由视频生成模型带动。这是中国大厂AI业务商业化提速的一个具体数字。",
+          "sources": [
+            {
+              "label": "The Information",
+              "url": "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion"
+            }
+          ]
+        },
+        {
+          "title": "美国参议员敦促 OpenAI 支持设立联邦AI监管机构",
+          "body": "参议员韦尔奇和贝内特致信奥特曼与布罗克曼,要求其支持《AI监管机构法案》:前沿模型发布前需认证,监管方可暂缓涉及灾难性风险的发布,罚款最高达上年全球营收的15%。这是本周继各州诉讼之后,又一项针对前沿模型的强硬立法动作。",
+          "note": "信件于12月17日发出,12月18日见报",
+          "sources": [
+            {
+              "label": "Latin Times",
+              "url": "https://www.latintimes.com/senators-urge-openai-back-ai-regulator-act-603044"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "谷歌发布 Gemini Helium,取代 Gemini 4 Hydrogen",
+          "body": "新的主力快速模型支持约100万 token 上下文和五档思考强度,输出约每秒251 token,多项基准超过 Hydrogen,API 标准价为每百万 token 输入1.5美元、输出7.5美元。它同时成为 Gemini App 新智能体的默认模型,对开发者的性价比竞争影响较大。",
+          "note": "谷歌称 Gemini App 全球推送,但未单独说明欧盟上线时间;AI Mode 与 Workspace 功能面向 AI Pro/Ultra 订阅用户",
+          "sources": [
+            {
+              "label": "VentureBeat",
+              "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 推出 GPT-Live-1.2,全双工语音加实时视频",
+          "body": "ChatGPT 语音现在能边听边说,同时通过摄像头或共享屏幕看画面,支持11种语言;付费用户默认使用完整版,免费和 Go 用户使用较小的 Quip 版本,API 也已开放。OpenAI 称其在5项视频基准中4项领先,幻觉显著减少。",
+          "note": "官方未单独说明欧盟/德国的地区限制",
+          "sources": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            },
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/openai-launches-gpt-live-12-with-native-full-duplex-video-in-chatgpt-and-api"
+            }
+          ]
+        },
+        {
+          "title": "Perplexity 推出编程智能体 Perplexity for Engineering",
+          "body": "它能在一个任务中途切换不同公司的编程模型并保留上下文,可在本机、远程服务器或云端运行,关闭电脑后仍可继续工作。目前面向 Pro 和 Max 订阅用户,支持 Mac 应用和 macOS/Linux 命令行。",
+          "note": "浏览器版、Windows 版和企业支持尚未推出",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
+            }
+          ]
+        },
+        {
+          "title": "Thinking Machines 开放实时多模态模型 Inkling Interaction 试用",
+          "body": "这个模型可同时听、说、看视频或屏幕并调用工具,还能在对话不中断的情况下把任务交给后台模型生成文件。这是 Murati 团队“交互能力内置于模型”路线的首次公开试用。",
+          "note": "免费试用仅限美国18岁以上居民,德国暂不可用;API 需排队申请;12月17日美国时间晚间开放,上期未收录",
+          "sources": [
+            {
+              "label": "Thinking Machines",
+              "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+            },
+            {
+              "label": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/"
+            }
+          ]
+        },
+        {
+          "title": "Meta 向开发者开放 Muse Realtime Voice 语音模型",
+          "body": "驱动 Meta MUSE 助手的语音到语音模型通过 API 开放,每分钟0.02美元(推理另计),提供200多种音色,重点支持11种语言。价格低于谷歌同类产品,但目前只处理音频、不是全双工。",
+          "note": "12月17日发布,上期未收录;未说明开发者 API 的地区限制",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "清华学者借助 GPT-6.3 Astra 提出椭圆曲线密码新攻击",
+          "body": "博士后张凯毅用 Codex 中的 GPT-6.3 Astra,约10小时得到一种针对椭圆曲线离散对数问题的经典(非量子)新算法,但破解256位密钥仍需约2^151步,比现有最好方法更慢,对比特币等系统没有现实威胁。其意义在于AI开始给出可被检验的密码分析新思路,结论仍待独立审查。",
+          "note": "论文署期12月16日,媒体报道和专家评论集中在12月17–18日",
+          "sources": [
+            {
+              "label": "Schneier on Security",
+              "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
+            },
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+            }
+          ]
+        },
+        {
+          "title": "谷歌发布开源医学嵌入模型 EmbeddingGemma for Biomedicine",
+          "body": "它把医学影像、临床文本和单细胞基因数据映射到同一检索空间,可在医院服务器或完全离线运行,压缩版不到200MB;据报道在多数医学影像与文本基准上超过 MedSigLIP。病人数据不出院即可做检索和分类,降低了医疗AI落地的隐私门槛。",
+          "note": "12月17日发布,上期未收录",
+          "sources": [
+            {
+              "label": "Google 博客",
+              "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+            }
+          ]
+        },
+        {
+          "title": "谷歌资助9个团队在实验室验证AI生成的科学假设",
+          "body": "Google.org 与 DeepMind 设立研究基金,资助帝国理工、MIT 等9个团队检验 Gemini 科学智能体(如 Co-Scientist)提出的假设,涉及癌症易感性、mRNA 疗法和抗病香蕉等。与 Anthropic 本周的同类计划一起,AI提出、人类验证的科研模式正在加速。",
+          "note": "12月17日格林尼治时间傍晚公布",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/google-org-research-activation-fund-ai-hypotheses-nine-teams"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
