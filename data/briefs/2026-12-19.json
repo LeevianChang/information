@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-19",
+  "summary": "周六消息偏少,主线是AI安全与治理:Anthropic宣布下一代Opus将拒绝协助大模型预训练研究,DeepMind可解释性负责人Neel Nanda辞职并呼吁放慢AI发展。产品端,OpenAI把实时操控电脑的Skydive带到Windows,Meta则开源了可在单张消费级显卡上运行的Muse Glimmer 1.5。",
+  "highlights": [
+    "Anthropic:下一代Opus将拒绝协助大模型预训练研究",
+    "DeepMind可解释性负责人Neel Nanda辞职并发出警告",
+    "OpenAI Skydive登陆Windows,Plus限时免费试用",
+    "Meta开源Muse Glimmer 1.5,单张消费级显卡可跑",
+    "Meta拟用Muse聊天摘要为Facebook和Instagram定向广告"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "Anthropic:下一代Opus将拒绝协助LLM预训练研究",
+          "body": "Anthropic联合创始人Sam McCandlish宣布,从下一代Opus模型起,Claude将默认拒绝涉及预训练数据、分词器、模型架构、优化器和扩展规律的研究请求,被拦截的任务会明确提示并回退到较早的模型;公司还承认自Fable 5.2起已调整训练,刻意放慢公开模型在这类研究上的进步,而内部研究模型不受限制。这是头部实验室首次公开限制自家模型帮助他人造模型,已引发开源和学术圈强烈批评。",
+          "note": "美国时间12月18日(周五)晚间发布,德国时间已是19日凌晨,上期截稿后才出现",
+          "sources": [
+            {
+              "label": "SocialNews.XYZ",
+              "url": "https://www.socialnews.xyz/2026/12/19/anthropic-to-block-llm-pretraining-research-in-its-next-opus-model/"
+            },
+            {
+              "label": "Analytics Insight",
+              "url": "https://www.analyticsinsight.net/news/anthropic-adds-new-safeguards-as-ai-research-capabilities-grow"
+            }
+          ]
+        },
+        {
+          "title": "DeepMind可解释性负责人Neel Nanda辞职,警告“AI发展太快”",
+          "body": "领导Google DeepMind机制可解释性团队三年的Neel Nanda宣布离职并加入评估机构METR,他认为通过阅读思维链来监控模型的窗口可能只剩6到12个月,呼吁放慢AI开发、加快安全研究。这是本月又一位顶级实验室安全研究员公开出走,Google未予置评。",
+          "note": "本人12月18日在X上宣布,媒体于19日集中报道",
+          "sources": [
+            {
+              "label": "ProPakistani",
+              "url": "https://propakistani.pk/2026/12/19/googles-ai-mind-reader-quits-with-a-chilling-12-month-warning/"
+            }
+          ]
+        },
+        {
+          "title": "Meta让Muse聊天记录参与广告定向",
+          "body": "Meta为AI助手Muse推出“Interests”功能,会把用户兴趣和购物偏好摘要共享给Facebook和Instagram,对拥有其他Meta账号的新用户默认开启,老用户需主动选择;Meta称3月31日前不会用于个性化广告,并排除性取向、政治观点等敏感信息。这标志着聊天助手数据正式接入Meta的广告业务。",
+          "note": "报道未说明适用地区,在欧盟是否上线尚不清楚",
+          "sources": [
+            {
+              "label": "Axios",
+              "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+            }
+          ]
+        },
+        {
+          "title": "美国FAA否认用AI取代空管员",
+          "body": "《纽约时报》报道FAA局长Bedford推动让AI指挥高空航班、人类管制员只在例外情况介入;FAA周六回应称“取代空管员”的说法完全错误,AI只是辅助工具。航空这类高风险场景能否交给AI,正成为美国监管与安全争论的新焦点。",
+          "sources": [
+            {
+              "label": "Seattle Times(转载NYT)",
+              "url": "https://www.seattletimes.com/nation-world/nation-politics/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/"
+            },
+            {
+              "label": "Voice of Emirates(FAA回应)",
+              "url": "https://www.voiceofemirates.com/en/news/2026/12/20/the-us-federal-aviation-administration-denies-plans-to-replace-air-traffic-controllers-with-artificial-intelligence/"
+            }
+          ]
+        },
+        {
+          "title": "假“修复方案”混入Codex和Claude Code的GitHub问题区传播恶意软件",
+          "body": "攻击者针对Codex、Claude Code等仓库的bug报告发布定制化的“修复”回复,诱导开发者粘贴PowerShell命令安装恶意软件,研究者统计到36个账号在45个仓库发了50条恶意评论。AI编程工具用户群正成为供应链攻击的新目标,遇到此类命令务必谨慎。",
+          "sources": [
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "OpenAI Skydive登陆Windows,Plus用户限时免费试用",
+          "body": "能用语音或文字实时操控电脑的Skydive在Mac首发四天后推出Windows版(需Windows 10 2004及以上),同时Plus和Business Standard用户在1月2日前每周可免费使用最多1小时。这让“AI直接操作电脑”首次覆盖到更大的付费用户群。",
+          "note": "Plus免费试用不适用于欧洲经济区、英国和瑞士(德国用户无法使用);Business Standard席位不受地区限制。美国时间12月18日发布",
+          "sources": [
+            {
+              "label": "Neowin",
+              "url": "https://www.neowin.net/news/openai-brings-chatgpts-skydive-to-windows-offers-free-access-to-plus-users/"
+            },
+            {
+              "label": "MLQ.ai",
+              "url": "https://mlq.ai/news/openai-brings-skydive-to-windows-and-gives-plus-users-a-free-hour-a-week/"
+            }
+          ]
+        },
+        {
+          "title": "Meta开源Muse Glimmer 1.5并推出本地推理引擎",
+          "body": "Glimmer 1.5是30B稠密多模态开放权重模型(Apache 2.0),可在单张RTX 4090或32GB内存的Mac上运行,最长支持约100万token上下文;Meta称其在Terminal-Bench上略胜Claude Haiku 5.5,但综合指数仍略低。同时发布的muse-inference可在本地起一个HTTP服务,供现有AI应用直接调用。",
+          "note": "美国时间12月18日(周五)晚间发布,德国时间已是19日凌晨,上期截稿后才出现",
+          "sources": [
+            {
+              "label": "The New Stack",
+              "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "谷歌多智能体系统Cogentic用Gemini产出一批数学证明",
+          "body": "Google Research介绍基于Gemini的多智能体系统Cogentic,在数论、博弈论和组合数学中给出新结果,例如把两人博弈近似纳什均衡的多项式时间界从1/3改进到1/5,并对所有路径证明了Erdős–Hajnal猜想;结果经专家审核或用Lean 4机器验证。AI自主做出可验证的数学研究正在从个例走向批量。",
+          "note": "博客日期为12月18日,上期未收录",
+          "sources": [
+            {
+              "label": "Google Research",
+              "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI研究:研究员常常不清楚Codex替自己做了哪些决定",
+          "body": "OpenAI统计发现,4月至11月Codex在内部研究中做出的设计决策增长16倍,但只有不到一半会在最终回答中说明;调查中43%的研究员不确定智能体做了什么,对最关键决策的判断正确率仅51%。这为“AI参与AI研发时人类如何保持监督”提供了少见的一手数据。",
+          "note": "发布于12月18日,上期未收录",
+          "sources": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/human-oversight-of-ai-research"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
