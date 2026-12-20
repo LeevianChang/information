@@ -3,10 +3,10 @@
   "summary": "周六消息偏少,主线是AI安全与治理:Anthropic宣布下一代Opus将拒绝协助大模型预训练研究,DeepMind可解释性负责人Neel Nanda辞职并呼吁放慢AI发展。产品端,OpenAI把实时操控电脑的Skydive带到Windows,Meta则开源了可在单张消费级显卡上运行的Muse Glimmer 1.5。",
   "highlights": [
     "Anthropic:下一代Opus将拒绝协助大模型预训练研究",
-    "DeepMind可解释性负责人Neel Nanda辞职并发出警告",
-    "OpenAI Skydive登陆Windows,Plus限时免费试用",
-    "Meta开源Muse Glimmer 1.5,单张消费级显卡可跑",
-    "Meta拟用Muse聊天摘要为Facebook和Instagram定向广告"
+    "DeepMind安全研究员Neel Nanda辞职并示警",
+    "OpenAI Skydive登陆Windows,Plus限时免费",
+    "Meta开源Muse Glimmer 1.5,单卡可跑",
+    "Meta拟用Muse聊天摘要做广告定向"
   ],
   "sections": [
     {
