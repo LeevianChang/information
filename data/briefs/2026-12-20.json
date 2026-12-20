@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-20",
+  "summary": "周日新发布不多,焦点是Anthropic限制Claude协助预训练研究引发的持续反弹:英伟达官方账号和马斯克公开表态批评,开发者发起#DeClaude。研究方面,OpenAI公布内部模型给出的BSD猜想秩部分证明,但尚无独立验证;微软CEO纳德拉则呼吁让网络防御方优先、低成本使用前沿AI。",
+  "highlights": [
+    "英伟达、马斯克公开批评 Anthropic 限制预训练研究",
+    "OpenAI 称内部模型证明 BSD 猜想秩部分,尚待验证",
+    "纳德拉呼吁让网络防御方优先、低价使用前沿AI",
+    "BBC:美国企业半年接到逾260万通AI代打电话",
+    "OpenAI 模型28小时为陌生芯片写出近极限内核"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "英伟达、马斯克公开批评Anthropic的预训练研究禁令",
+          "body": "英伟达官方AI账号发帖称“限制研究让我们困惑”,并附黄仁勋支持开源的视频,马斯克回复表示认同;开发者发起#DeClaude退订潮,还出现专门排除Anthropic的“MIT + NO CLAUDE”许可证。这场争论把“前沿实验室能否限制他人做AI研究”推到台前,截至周日Anthropic尚未回应英伟达。",
+          "note": "Anthropic原始公告发布于12月18日(上期已报道),此条为12月19日晚至20日的后续反应",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+            }
+          ]
+        },
+        {
+          "title": "纳德拉:前沿AI应让网络防御方优先、低成本使用",
+          "body": "微软CEO纳德拉周日在X上发文,称AI发现漏洞的速度已超过企业修补速度,主张给防御方提前且更便宜地使用最强模型,同时限制最危险能力的扩散。此前微软已于12月18日把关键产品迁移到后量子/混合加密的期限从2029年提前到2027年底,理由正是AI可能找到破解现有密码学的新攻击。",
+          "sources": [
+            {
+              "label": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/artificial-intelligence/microsofts-nadella-urges-cheap-ai-access-for-cyber-defenders"
+            },
+            {
+              "label": "The Next Web(后量子加密期限)",
+              "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+            }
+          ]
+        },
+        {
+          "title": "BBC:AI代打电话激增,美国企业半年接到逾260万通",
+          "body": "安全公司Pindrop统计,自7月以来其监测的美国企业已接到超过260万通由AI代用户拨打的电话,Meta的Muse智能体上线通话功能后增长明显;富国银行已修改条款,将AI代理的操作视为客户本人发起。客服中心正面临如何识别、验证“善意机器人”的新问题。",
+          "note": "数据仅覆盖Pindrop监测的美国企业;报道中测试的OsmO为ChatGPT插件",
+          "sources": [
+            {
+              "label": "JFeed(援引BBC报道)",
+              "url": "https://www.jfeed.com/tech/ai-bot-calls-flood-customer-service"
+            },
+            {
+              "label": "NewsLantern(BBC原文转载)",
+              "url": "https://newslantern.com/news/28829/2026-12-20/ai-bot-phone-calls-are-turning-the-tables-on-call-centres"
+            }
+          ]
+        },
+        {
+          "title": "王毅在世界人工智能合作组织会议上呼吁加强AI安全护栏",
+          "body": "中国外长王毅在上海举行的世界人工智能合作组织全体会议上警告不受约束的AI开发与竞争,提出涵盖全球治理、互利合作、AI安全和普惠的四点主张。这表明中国正借这一新组织争取全球AI治理话语权。",
+          "note": "会议于12月19日举行,略早于本期24小时窗口",
+          "sources": [
+            {
+              "label": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition"
+            },
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/government/wang-yi-ai-safeguards-shanghai-group/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "腾讯WorkBuddy接入阿里Qwen4-Max,付费用户优先",
+          "body": "腾讯在办公智能体WorkBuddy中加入阿里2.4万亿参数的Qwen4-Max(支持图像输入、100万token上下文),算力紧张期间付费订阅用户优先使用,并将自家混元Hy4推理容量扩大十倍。竞争对手互相接入模型,说明国内智能体产品正转向“多模型平台”。",
+          "note": "12月19日宣布,20日在国内媒体广泛讨论;WorkBuddy主要面向中国市场",
+          "sources": [
+            {
+              "label": "Pandaily",
+              "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model"
+            },
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/corporate/tencent-workbuddy-alibaba-qwen4-max-subscribers/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "OpenAI公布内部模型对BSD猜想“秩部分”的证明",
+          "body": "OpenAI在公开数学仓库上传了由未发布内部模型生成的手稿(其一约900页)、三篇配套论文和Lean形式化代码,声称证明了千禧年难题BSD猜想中“秩等于L函数零点阶”的部分。若成立将是AI数学研究的里程碑,但目前没有外部独立核验,仓库本身也称其为“原始研究数据”,克雷研究所未表态。",
+          "note": "12月19日上传,20日起引发广泛关注",
+          "sources": [
+            {
+              "label": "GitHub openai/math",
+              "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI:模型28小时为陌生芯片写出达97%理论上限的内核",
+          "body": "OpenAI称其模型仅凭Etched芯片文档,就为训练数据中从未出现的架构写出Kimi-K3推理所需的Gated MLA内核,28小时内达到估计性能上限的97%,另对已有实现优化后单芯片预填充吞吐提升14%。这显示AI已能承担底层系统优化,也正是Anthropic担忧的“AI自我加速”能力。",
+          "note": "OpenAI原文发布于12月18日,20日起被广泛报道",
+          "sources": [
+            {
+              "label": "OpenAI",
+              "url": "https://openai.com/index/faster-inference-with-etched"
+            },
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/technology/openai-etched-inference-kernel-28-hours/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
