@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-22",
+  "summary": "刚过去的一天,欧洲企业软件迎来年度最大AI并购:SAP以约30亿美元洽购巴黎AI规划公司Pigment。美国监管路线之争升温,白宫AI工作组称现有法律已足够,而各大AI公司在民主党接掌国会前纷纷抛出监管方案。模型方面,月之暗面发布首个Flash级模型Kimi K3.2 Flash,Reflection AI则把839B的Beam 2.0 Base锁进受限访问计划。",
+  "highlights": [
+    "SAP约30亿美元洽购AI规划公司Pigment",
+    "白宫AI工作组:现有法律足以应对AI危害",
+    "Meta被诉:Muse借推送通知读取Signal消息",
+    "月之暗面发布Kimi K3.2 Flash,支持百万上下文",
+    "Reflection将839B基座模型改为受限授权",
+    "147个智能体自组织团队三小时写出SMT求解器"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "SAP与Pigment进入独家收购谈判,报道称作价约30亿美元",
+          "body": "SAP于12月22日宣布与巴黎起家的AI规划公司Pigment进行独家谈判,CNBC援引知情人士称价格约30亿美元,将是SAP自2019年收购Qualtrics以来最大的一笔交易。Pigment用AI智能体根据自然语言搭建财务、人力和供应链计划模型,年经常性收入已超1亿美元;交易还需职工委员会咨询和监管批准,预计2027年上半年完成。",
+          "sources": [
+            {
+              "label": "MACCUS",
+              "url": "https://maccus.fr/en/sap-pigment-acquisition/"
+            },
+            {
+              "label": "The Cryptonomist",
+              "url": "https://en.cryptonomist.ch/2026/12/22/sap-ai-acquisition/"
+            }
+          ]
+        },
+        {
+          "title": "白宫AI工作组发布法律备忘录:现有法律已能保护美国人",
+          "body": "白宫AI工作组12月22日列举了现行美国法律中覆盖AI相关危害的条款,称开发者最终要为其产品造成的伤害负责,并要求各机构评估是否需要新授权、还是更新现有授权即可。同日路透社梳理了微软、Anthropic、OpenAI、Meta和谷歌在民主党接掌国会前提出的监管方案,包括强制发布前安全测试、新设监管机构和在实验室内嵌入独立审计员等,两种路线的分歧正在拉大。",
+          "sources": [
+            {
+              "label": "Reuters(US News转载)",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-12-22/white-house-ai-task-force-says-us-already-has-laws-to-protect-americans"
+            },
+            {
+              "label": "Reuters Factbox",
+              "url": "https://www.usnews.com/news/politics/articles/2026-12-22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress"
+            }
+          ]
+        },
+        {
+          "title": "Meta遭起诉:Muse被指通过安卓推送通知读取加密Signal消息",
+          "body": "一名加州男子在北加州联邦法院起诉Meta,称其AI助手Muse绕过Meta自家的Connector授权工具,借读取安卓推送通知获取他的Signal加密消息,还接触了健康记录和金融账户。此前已有多州就Muse的数据访问展开调查,这起诉讼让“智能体能看到多少”成为更直接的法律问题。",
+          "sources": [
+            {
+              "label": "AI Weekly(援引Bloomberg Law)",
+              "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications"
+            }
+          ]
+        },
+        {
+          "title": "欧盟委员会接管英伟达收购Hugging Face的并购审查",
+          "body": "这笔约129亿美元的交易本未达到欧盟申报门槛,但应英伟达请求、且德国、爱尔兰和意大利均未反对,改由布鲁塞尔统一审查;英伟达须正式申报并获批后才能完成收购。这决定了谁来审,而不是能否成交;英伟达关于保持平台开放中立的承诺目前仍只是自愿表态。",
+          "note": "欧盟委员会声明发布于12月21日,主要报道集中在12月22日。",
+          "sources": [
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/government/eu-review-nvidia-hugging-face-acquisition/"
+            },
+            {
+              "label": "Cryptopolitan",
+              "url": "https://www.cryptopolitan.com/nvidia-hugging-face-takeover-europe-scrutiny/"
+            }
+          ]
+        },
+        {
+          "title": "报道:xAI全部11位联合创始人均已离开",
+          "body": "据The Next Web报道,马斯克的xAI在今年2月被SpaceX收购后,11位联合创始人已全部离职。这意味着xAI的初创研究团队彻底换血,其后续模型路线更直接由SpaceX体系主导。",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild"
+            }
+          ]
+        },
+        {
+          "title": "skills.sh下架被用来投毒的智能体技能",
+          "body": "JFrog披露,攻击者刷榜把数千个托管在surge.sh上的恶意“智能体技能”推上skills.sh热门榜,安装后会投放Windows信息窃取木马,部分还被多个扫描器评为安全;skills.sh已于12月22日下架这批条目。给编程智能体装第三方技能,正在成为新的软件供应链风险。",
+          "sources": [
+            {
+              "label": "JFrog Research",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            },
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "月之暗面发布首个Flash级模型Kimi K3.2 Flash",
+          "body": "Kimi K3.2 Flash于12月22日陆续上线Kimi Work、Kimi Code、Kimi.com和App,预计24小时内覆盖全部用户;它支持100万token上下文,原生接受图片和视频输入,主打速度和成本。API和开放权重要在未来几周才推出,目前还不能按量调用。",
+          "note": "API与权重尚未开放;所列价格(每百万token约0.30/1.20美元)尚未正式计费。",
+          "sources": [
+            {
+              "label": "新浪AI热点小时报",
+              "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xojt.html"
+            },
+            {
+              "label": "explainx.ai",
+              "url": "https://explainx.ai/blog/kimi-k3-2-flash-first-flash-model-1m-context-price-benchmarks-claimed-vs-verified-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "Reflection AI把839B的Beam 2.0 Base改为受限授权",
+          "body": "这款稀疏MoE基座模型总参数8390亿、每token激活390亿,但不再像Beam 1.0那样以Apache 2.0开放,而是只通过“可信访问计划”以专有许可提供给有能力自行后训练和对齐的企业,企业可拥有自己训练出的定制模型。Reflection称未对齐的超大基座模型直接开放风险不同,完成后训练的Beam 2.0仍计划于2027年初开源。",
+          "note": "申请通道于12月21日(美国时间)开放,VentureBeat等于12月22日报道;入选计划不保证获得权重。",
+          "sources": [
+            {
+              "label": "VentureBeat",
+              "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models"
+            },
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/reflection-ai-gates-839b-beam-20-base-behind-access-program"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "SMAT:自组织智能体团队三小时从零写出SMT求解器",
+          "body": "华中科技大学、微软亚洲研究院和复旦的研究者提出SMAT,团队从1个智能体起步,成员可平等地招募、暂停或解散同伴,高峰时有147个成员同时工作,约三小时写出一个SMT求解器,在同硬件本地复测中五个赛道全部超过SMT-COMP 2026冠军(非正式参赛)。在ProgramBench上它比固定32人团队高8.91个百分点,总成本低43.2%,说明“无中心指挥”的动态团队可能比固定编排更高效。",
+          "sources": [
+            {
+              "label": "论文(Hugging Face Papers)",
+              "url": "https://huggingface.co/papers/2612.34628"
+            },
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/microsoft-smat-147-agent-team-tops-smt-comp-2026-winners"
+            }
+          ]
+        },
+        {
+          "title": "Mollick用Claude Opus 5.6智能体跑完1万多项O*NET职业任务",
+          "body": "沃顿商学院的Ethan Mollick让Claude Opus 5.6智能体尝试美国劳工部O*NET数据库中10,643项电脑类工作任务,另一组智能体评分认为52%的日常任务和11%的高难度任务无需人工再加工。数据和代码已公开,但目前还没有人工核查过这些产出和评分,结论应视为初步信号。",
+          "sources": [
+            {
+              "label": "GitHub: emollick/onet-tasks",
+              "url": "https://github.com/emollick/onet-tasks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
