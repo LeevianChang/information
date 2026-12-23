@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2026-12-23",
+      "summary": "刚过去的一天，欧洲AI格局有实质变化：Cohere完成与德国Aleph Alpha的合并，以柏林和多伦多双总部运营。AI安全仍是焦点，METR对Anthropic内部智能体管控的独立评估引发大量报道；Cloudflare称AI驱动的攻击让应急求助激增3000%，Palo Alto Networks随即宣布收购AI攻防初创公司Terra。开源方面，智谱Z.ai放出754B的GLM-5.4权重。",
+      "count": 9,
+      "lead": "Cohere完成与德国Aleph Alpha的合并"
+    },
+    {
       "date": "2026-12-22",
       "summary": "刚过去的一天,SAP宣布与巴黎AI规划公司Pigment独家谈判收购,报道作价约30亿美元,将是其2019年以来最大交易。美国监管路线之争升温,白宫AI工作组称现有法律已足够,而各大AI公司在民主党接掌国会前纷纷抛出监管方案。模型方面,月之暗面发布首个Flash级模型Kimi K3.2 Flash,Reflection AI则把839B的Beam 2.0 Base锁进受限访问计划。",
       "count": 10,
