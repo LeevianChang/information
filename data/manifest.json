@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2026-12-24",
+      "summary": "平安夜前后行业节奏明显放缓，最主要的新发布来自中国：腾讯开源多模态模型Hy4.1 flash，支持百万token上下文，电脑操作成绩大幅提升。美国的AI治理讨论继续升温：Altman再次呼吁设立联邦AI监管机构，进步派团体联盟则准备用AI监管承诺来考核2028年的总统候选人。德国方面，Pony.ai与Verne计划借Uber平台在柏林测试无人驾驶出租车。",
+      "count": 8,
+      "lead": "Altman再次呼吁设立联邦AI监管机构"
+    },
+    {
       "date": "2026-12-23",
       "summary": "刚过去的一天，欧洲AI格局有实质变化：Cohere完成与德国Aleph Alpha的合并，以柏林和多伦多双总部运营。AI安全仍是焦点，METR对Anthropic内部智能体管控的独立评估引发大量报道；Cloudflare称AI驱动的攻击让应急求助激增3000%，Palo Alto Networks随即宣布收购AI攻防初创公司Terra。开源方面，智谱Z.ai放出754B的GLM-5.4权重。",
       "count": 9,

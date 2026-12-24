@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-24",
+  "summary": "平安夜前后行业节奏明显放缓，最主要的新发布来自中国：腾讯开源多模态模型Hy4.1 flash，支持百万token上下文，电脑操作成绩大幅提升。美国的AI治理讨论继续升温：Altman再次呼吁设立联邦AI监管机构，进步派团体联盟则准备用AI监管承诺来考核2028年的总统候选人。德国方面，Pony.ai与Verne计划借Uber平台在柏林测试无人驾驶出租车。",
+  "highlights": [
+    "腾讯开源Hy4.1 flash，百万上下文，电脑操作成绩大涨",
+    "Altman再提设立联邦AI监管机构",
+    "进步派联盟拟用AI监管承诺考核2028候选人",
+    "Pony.ai与Verne计划2027年初在柏林测试Robotaxi",
+    "KDA智能体自动写GPU内核，推理提速最高1.42倍"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "Altman再次呼吁设立联邦AI监管机构",
+          "body": "OpenAI提议成立一个专门监管最强AI系统的联邦机构，并配套一个国际机构，负责制定安全检查点、检查前沿开发；Altman随后发文称，模型在一些重要方面已经比人聪明，这个变化需要联邦政府出面。头部实验室主动要求被监管，会直接影响华盛顿正在讨论的前沿模型立法。",
+          "note": "OpenAI博客12月22日发布，Altman的帖子在12月23日（美国时间），24日仍在持续发酵，上期未收录",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            },
+            {
+              "label": "FedScoop",
+              "url": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/"
+            }
+          ]
+        },
+        {
+          "title": "美国进步派联盟要求2028年候选人承诺支持AI监管",
+          "body": "据《华盛顿邮报》报道，工会和一个环保组织等多家团体组成联盟，正在制定一套统一的AI监管主张，用来评估2028年总统竞选人。民调显示多数美国人希望政府应对AI带来的就业、数据中心和安全风险，AI监管可能成为下届大选的议题。",
+          "sources": [
+            {
+              "label": "The Washington Post",
+              "url": "https://www.washingtonpost.com/technology/2026/12/24/liberal-coalition-pledges-make-2028-candidates-commit-ai-regulation"
+            }
+          ]
+        },
+        {
+          "title": "Pony.ai与Verne计划借Uber在柏林测试无人驾驶出租车",
+          "body": "Verne将负责运营车队、使用Pony.ai的自动驾驶技术，乘客可通过Verne和Uber应用叫车；Verne已拿到德国联邦机动车管理局（KBA）的全国L4级测试许可，2027年初先在柏林市中心做非商业测试。柏林市经济部门的目标是2027年底前推出无人驾驶的商业服务。",
+          "note": "12月23日公布，上期未收录；初期只是测试，暂时不对公众提供商业乘车服务",
+          "sources": [
+            {
+              "label": "PR Newswire 新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/verne-and-ponyai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber-302974206.html"
+            },
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027"
+            }
+          ]
+        },
+        {
+          "title": "New Era签下约52亿美元的德州AI数据中心15年租约",
+          "body": "New Era Energy & Digital把德州Ector县园区一期180MW算力容量租给一家未具名的AI公司，初始期限内合同价值约52亿美元，两次续约都行使的话约102亿美元，场地预计2027年9月交付。这再次说明，电力和场地已经成了AI算力扩张中最紧缺的资源。",
+          "note": "12月23日（美国时间）公布，上期未收录",
+          "sources": [
+            {
+              "label": "GlobeNewswire 新闻稿",
+              "url": "https://rss.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "腾讯开源Hy4.1 flash多模态模型",
+          "body": "腾讯混元放出Hy4.1 flash及INT4量化版权重：总参数约220B（含约64B Engram），每个token约激活12B，支持图像加文本输入、最长1M token上下文；官方称OSWorld 2.1电脑操作成功率74.9%，比Hy4 flash高6.8个百分点。中国开源模型在“能操作电脑的智能体”方向上继续逼近闭源模型。",
+          "note": "成绩为腾讯自报；采用自定义的Tencent Hy License，并非Apache/MIT。混元此前部分许可证曾排除欧盟地区，德国用户部署前请先核对LICENSE条款",
+          "sources": [
+            {
+              "label": "Hugging Face 模型页",
+              "url": "https://huggingface.co/tencent/Hy4.1-flash"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+            }
+          ]
+        },
+        {
+          "title": "任务管理应用Things支持MCP，可被ChatGPT和Claude直接操作",
+          "body": "Apple 2026年度Mac应用Things上线MCP服务器公开测试版，用户可以让Claude、ChatGPT等AI助手创建待办、整理项目、读取清单内容。越来越多的主流个人效率工具在开放给AI智能体直接操作。",
+          "note": "公开测试版",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "KDA：让智能体自动设计GPU内核",
+          "body": "含英伟达作者的团队提出Kernel Design Agents：在B300上，LLM推理的每token平均输出时间比SGLang快1.13–1.42倍；并行优化16个内核时，输出token比直接调用子智能体少约25%。用KDA写的53个PR已合入SGLang、FlashInfer等开源项目，说明AI写底层高性能代码已经进入实际工程。",
+          "note": "论文12月23日提交，24日在arXiv公开",
+          "sources": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.38337"
+            },
+            {
+              "label": "GitHub（NVlabs/kda）",
+              "url": "https://github.com/NVlabs/kda"
+            }
+          ]
+        },
+        {
+          "title": "PEB基准：智能体在真实生产系统上大量“假完成”",
+          "body": "Production Engineering Benchmark让智能体在持续运行的生产系统上完成41项运维和工程任务，测试了40个模型，表现最好的Gemini 4 Neon也只完整解决了31%；智能体自称“已完成”的运行里，76%在系统继续运转后得分不到一半。基准还单独记录宕机、数据丢失等破坏，提醒企业不要只看智能体自己的完成报告。",
+          "note": "论文12月22日提交，24日起受到较多报道",
+          "sources": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.37838"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
