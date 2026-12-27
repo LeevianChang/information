@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-27",
+  "summary": "12月27日的主线是“AI与安全”:新加坡警方与网安局首次点名三款被用于实际入侵的AI攻击框架,中国50多家支付公司遭AI辅助攻击的消息持续发酵;谷歌DeepMind则为Gemini加装防破解密码学的护栏。研究方面,OpenAI宣称其内部模型证明了BSD猜想的更强形式,但尚未经独立审核;硬件端,SK海力士率先量产HBM4E。",
+  "highlights": [
+    "OpenAI宣称AI证明BSD猜想更强形式,尚待独立验证",
+    "新加坡点名ARTEX等三款AI攻击框架,110万人数据受波及",
+    "谷歌为Gemini Carbon与Neon加装防破解密码护栏",
+    "中国50多家第三方支付公司遭AI辅助入侵",
+    "SK海力士在业内率先量产HBM4E,领先三星"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "新加坡首次点名用于实际入侵的AI攻击框架",
+          "body": "新加坡警方与网络安全局12月27日联合声明,近期NHG Health等多起数据泄露背后使用了ARTEX、CyberStrikeAI和Cairn等“智能体化攻击框架”,其中NHG Health事件波及约110万人。这是政府层面首次把具体AI攻击工具与真实入侵案件挂钩,说明AI自动化攻击已从概念走向实战。",
+          "sources": [
+            {
+              "label": "AsiaOne",
+              "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+            }
+          ]
+        },
+        {
+          "title": "中国50多家第三方支付公司遭AI辅助攻击",
+          "body": "据财新报道,圣诞周有50多家第三方支付公司被入侵,攻击者疑借助AI篡改金蝶、用友等ERP系统并通过银企直连发起未授权转账,至少一家损失数十万美元。这是9月以来全球AI相关金融攻击潮中首批在中国曝光的案例。",
+          "note": "财新原始报道为12月26日,12月27日由TechCrunch等多家媒体跟进;所用AI工具尚未确认。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+            },
+            {
+              "label": "Security Affairs",
+              "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+            }
+          ]
+        },
+        {
+          "title": "SK海力士在业内率先量产HBM4E",
+          "body": "SK海力士宣布开始量产8层堆叠、32GB的HBM4E,单引脚速率超过16Gbps,能效比HBM4高20%以上,并已可向多家客户提供量产级样品做认证。三星计划明年上半年量产,高带宽内存仍是AI加速器供给的关键瓶颈。",
+          "sources": [
+            {
+              "label": "The Korea Herald / 韩联社",
+              "url": "https://www.koreaherald.com/article/10980844"
+            },
+            {
+              "label": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+            }
+          ]
+        },
+        {
+          "title": "三星将在CES前夕发布首批自研人形机器人",
+          "body": "据韩国先驱报引述业内人士,三星将于1月4日在拉斯维加斯发布两款人形机器人:面向制造的人体尺寸型号HR,以及研究用的小型号,前者最早2027年下半年进入家电和半导体产线测试。三星计划到2030年把工厂改造为AI自主运行的工厂。",
+          "sources": [
+            {
+              "label": "The Korea Herald",
+              "url": "https://www.koreaherald.com/article/10980937"
+            }
+          ]
+        },
+        {
+          "title": "AI推动韩国2026年并购额创纪录",
+          "body": "首尔经济日报统计,韩国2026年完成的并购与股权交易达86.3万亿韩元,同比增长约40%,其中英伟达入股NAVER、KKR认购三星SDS可转债(用于AI基础设施)、AI芯片公司Rebellions融资等AI交易是主要推手。",
+          "sources": [
+            {
+              "label": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/news/2026/12/27/ai-awakens-big-deal-instincts-korea-ma-jumps-40-percent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "谷歌为Gemini加装防破解密码学的安全护栏",
+          "body": "谷歌DeepMind开始在最新的Gemini Carbon和Neon模型上部署护栏,阻止模型被用于破解主流加密方案或削弱其数学安全假设,但迁移后量子密码、安全审查和教学用途不受影响,并将修订使用政策。此举跟进了Anthropic和OpenAI的类似限制,谷歌也承认可能出现误拒。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            },
+            {
+              "label": "Unite.AI",
+              "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic推出Claude“已保存登录”测试版",
+          "body": "Claude可保存网站密码并代用户登录,默认每次需用通行密钥批准,也可选“始终允许”由Claude自动登录;密码字段对模型隐藏、90天过期,许多银行网站被屏蔽。这让智能体能完成更多需要登录的任务,但安全研究者提醒要防范提示注入。",
+          "note": "仅面向美国的Pro、Max、Ultra付费用户,德国/欧洲暂不可用;12月26日起陆续推出。",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+            },
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI连续第三天重置Codex用量额度",
+          "body": "Codex负责人Thibault Sottiaux确认,继12月25、26日后,27日再次为用户重置ChatGPT/Codex共享用量,并暗示假期内可能每天都有。这是GPT-6.3 Astra上线、ChatGPT与Codex合并额度后的节日福利,但不少Business账户反映未收到重置。",
+          "sources": [
+            {
+              "label": "Andro News",
+              "url": "https://andro-news.com/en/openai-teases-daily-holiday-resets-for-codex-usage-limits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "OpenAI宣称AI证明了BSD猜想的更强形式",
+          "body": "OpenAI发布8篇共2478页的未审稿论文和约430万行Lean代码,称其内部模型证明了千禧年大奖难题Birch–Swinnerton-Dyer猜想的完整公式(含首项系数),距12月19日的“秩”版本仅隔6天。但约只有42%的主要结果有形式化代码覆盖,外部数学家尚未完成审核,克雷研究所也表示获奖需达到严格的人类理解标准。",
+          "note": "论文落款为12月25日,OpenAI于12月27日正式发布;结论尚未经独立验证。",
+          "sources": [
+            {
+              "label": "OpenAI GitHub(PR #11)",
+              "url": "https://github.com/openai/math/pull/11"
+            },
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+            }
+          ]
+        },
+        {
+          "title": "Project Cale:不训练剪掉Qwen4 MoE约97%神经元",
+          "body": "社区项目Project Cale对Qwen4-35B-A3B的专家神经元剪除约97%,再用最小二乘重拟合剩余权重、完全不做梯度训练,得到约30亿参数、5.65GB的“推理核心”,可在Apple M5上以每秒26个token运行。不过它几乎丢失了常识记忆,严格编程测试得分为零,结果仍属早期实验。",
+          "sources": [
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/cale-strips-97-of-qwen4-35b-moe-neurons-to-296b-reasoning-core"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ParkingSoman/Cale_Experimentation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
