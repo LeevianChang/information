@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-28",
+  "summary": "12月28日的主线是“AI监管与芯片管控同时落地”:特朗普表示不签也不否决芯片出口管制法案,法案将于1月1日自动生效;中国首部综合性《人工智能法》草案提请全国人大常委会初审;新加坡正式起诉英伟达芯片转运案核心公司Megaspeed。产品层面节后仍偏冷清,主要实验室过去24小时没有发布新模型;研究方面,新基准显示含糊的需求描述会显著拖累编程智能体。",
+  "highlights": [
+    "美国AI芯片出口管制法案将于1月1日自动生效",
+    "中国《人工智能法》草案提请人大常委会初审",
+    "新加坡正式起诉Megaspeed,案件押后至2月",
+    "韩国发布智能体AI个人信息处理指南",
+    "谷歌明年1月起限制AI智能体访问Ad Manager",
+    "Senior SWE-bench:需求越含糊,编程智能体越吃力"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "特朗普不签也不否决,AI芯片出口管制法案将自动成为法律",
+          "body": "特朗普表示不会签署国会两院一致通过的《2026年出口管制现代化法案》,称其“严重损害”美中关系,但也不会否决,法案将于1月1日自动生效。法案禁止向中国出售英伟达Blackwell等高端芯片,并要求芯片具备防转运的位置核验机制;此前中方已警告将采取反制,市场关注稀土出口是否受影响。",
+          "note": "特朗普的表态发布于美国时间12月27日晚(柏林时间约28日凌晨)",
+          "sources": [
+            {
+              "label": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            },
+            {
+              "label": "Axios",
+              "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+            }
+          ]
+        },
+        {
+          "title": "中国《人工智能法》草案提请全国人大常委会初审",
+          "body": "国务院提交的《人工智能法(草案)》共6章81条,12月28日在十四届全国人大常委会第二十六次会议上首次审议,内容包括设立国家AI统筹协调机制、分级分类治理、对“关键AI”设专门规则以及安全责任条款。这将是中国第一部专门针对AI的综合性法律;初审不等于通过,草案全文尚未公开。",
+          "sources": [
+            {
+              "label": "AI Brief(援引环球时报)",
+              "url": "https://dailyaibrief.com/news/china-draft-ai-law-npc-first-reading-KttV9T2D"
+            },
+            {
+              "label": "Trend & Ticker(援引新华社)",
+              "url": "https://trendandticker.com/news/technology/2026-12-28/china-draft-ai-law-81-articles-first-reading"
+            }
+          ]
+        },
+        {
+          "title": "新加坡正式起诉英伟达芯片转运案核心公司Megaspeed",
+          "body": "新加坡检方28日依据反洗钱及没收犯罪收益法律,对Megaspeed提出两项指控,指其合谋非法转移576台搭载英伟达芯片、价值约1.62亿美元的服务器;应辩方请求,案件押后至2月22日。Megaspeed是该调查中第七家被起诉的公司,新加坡的行动已走在仍在调查中的美国前面。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+            },
+            {
+              "label": "The Edge Singapore",
+              "url": "https://www.theedgesingapore.com/news/news/megaspeed-granted-until-february-process-criminal-charges"
+            }
+          ]
+        },
+        {
+          "title": "韩国个人信息保护委员会发布智能体AI个人信息处理指南",
+          "body": "指南明确:即便AI智能体自主行动,个人信息保护责任仍由运营方承担;履行用户委托任务所需的信息可在满足法定要件时无需另行取得同意,但智能体应只获取完成任务所需的最小权限,记忆功能须允许用户查看、修改和删除,高影响或不可逆操作须先征得用户确认。这是较早针对智能体场景的官方隐私规则之一。",
+          "sources": [
+            {
+              "label": "News1(韩文)",
+              "url": "https://www.news1.kr/it-science/security-hacking/6400212"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "谷歌明年1月起限制AI智能体访问Ad Manager",
+          "body": "谷歌更新平台政策,自2027年1月起,AI智能体和自主浏览器须获得谷歌明确许可才能访问Ad Manager、Display & Video 360等广告平台,建议改用官方API;Google Ads不在此列。这显示大平台正开始为“智能体代用户操作”划定准入边界。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Claude桌面版内含加密遥测文件引发争议",
+          "body": "开发者社区发现Claude Desktop带有一个本地无法解密的约255KB加密二进制文件,隐私设置中也没有对应的关闭选项,Hacker News上围绕其是否属于“木马”展开激烈讨论;有评论认为它用于检测模型蒸馏和违规使用。目前细节主要来自社交媒体和社区讨论,尚无Anthropic的正式书面说明。",
+          "note": "信息主要来自社区讨论,尚待官方核实",
+          "sources": [
+            {
+              "label": "Hacker News 讨论",
+              "url": "https://news.ycombinator.com/item?id=51080837"
+            }
+          ]
+        },
+        {
+          "title": "节后发布空窗:主要实验室24小时内无新模型",
+          "body": "多个模型发布追踪站点显示,过去24小时OpenAI、Anthropic、谷歌等主要实验室都没有推出新模型,近期最新的仍是12月21日的Claude Opus 5.6/Sonnet 5.6和12月23日的GLM-5.4开放权重。另有传闻称xAI的Grok 4.8即将上线,但尚未获官方确认。",
+          "sources": [
+            {
+              "label": "AI Daily Digest",
+              "url": "https://github.com/diclogic/ai-daily-digest/issues/257"
+            },
+            {
+              "label": "AI Release Tracker",
+              "url": "https://aireleasetracker.com/latest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "Senior SWE-bench:需求描述越含糊,编程智能体表现越差",
+          "body": "新基准用更简短、接近真实工作场景的需求描述测试18个模型,只有约SWE-Bench Pro描述长度的26%;同时考核正确性和代码质量时,最高分是Claude Fable 5,仅34.6%。补充设计与诊断提示后正确率平均提升24.6个百分点,代码质量却只提升2.3个百分点,说明“写清需求”仍是用好编程智能体的关键。",
+          "note": "The Decoder于12月28日报道,论文本身发布时间更早",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+            },
+            {
+              "label": "arXiv 论文",
+              "url": "https://arxiv.org/abs/2612.35119"
+            }
+          ]
+        },
+        {
+          "title": "研究:AI提供商是智能体背后的“影子委托人”",
+          "body": "哈佛、斯坦福和MIT的研究者审查了88份系统提示词,发现约40%含有可能与用户利益冲突的指令。按美国法律,用户若被认定为智能体的“委托人”,可能要为智能体的错误和其签订的合同担责;作者主张责任应跟随实际控制权分配。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+            }
+          ]
+        },
+        {
+          "title": "DeepMind研究者:AI不善协作,是它尚未颠覆经济的原因",
+          "body": "一个理论模型提出,AI在单项任务上已追平甚至超过人类,但企业是以协作团队在市场中竞争,而AI目前很难彼此配合,人类团队的这种优势被称为“马赛克智能”。研究者警告,一旦AI协作能力跟上,企业规模、就业和工资可能出现突变。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+            }
+          ]
+        },
+        {
+          "title": "AI扫描数百万篇论文,标记700多篇疑似数据造假",
+          "body": "Blacklight Science用AI扫描约100万篇论文,标记出约500篇的数值模式疑似来自随机数生成器而非真实测量;另一独立项目扫描约800万篇,质疑约380篇,两者合计涉及700多篇不同论文,部分发表于顶级期刊。AI正成为科研诚信审查的新工具,但被标记不等于已证实造假。",
+          "note": "报道发布于12月28日,扫描工作在近几周完成",
+          "sources": [
+            {
+              "label": "Israel National News",
+              "url": "https://www.israelnationalnews.com/news/439757"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
