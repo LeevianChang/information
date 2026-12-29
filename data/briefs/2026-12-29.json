@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-29",
+  "summary": "过去24小时的主线是“AI安全事故集中曝光”:谷歌承认攻击者在圣诞期间窃取了两款Gemini 4模型的代码,Anthropic为Claude应用里未披露的设备指纹收集道歉并删除数据。监管方面,美国众议院民主党将在2月传唤五家前沿AI公司CEO作证;研究上,一份疑由AI辅助完成的朗兰兹纲领部分证明引发数学界关注。",
+  "highlights": [
+    "谷歌证实攻击者窃取两款Gemini 4模型代码",
+    "Anthropic移除Claude设备指纹模块并道歉",
+    "美众议院2月将传唤马斯克、奥特曼等AI公司CEO",
+    "美国芯片新法要求公开“模型蒸馏窃取者”名单",
+    "匿名AI辅助证明朗兰兹纲领部分结论,正在验证",
+    "蚂蚁旗下Robbyant融资约8.9亿美元造机器人“大脑”"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "谷歌证实黑客窃取两款Gemini 4模型代码",
+          "body": "谷歌称攻击者于12月24–25日利用一名员工凭据相关漏洞,进入独立的云端测试环境,拿走了Gemini 4 Hydrogen与Carbon部分版本的代码;未发现模型被篡改或用户、训练数据泄露,是否涉及权重未说明。这被认为是首起公开披露的大型AI实验室模型代码失窃事件,谷歌呼吁行业联合防范模型窃取与蒸馏。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+            },
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic移除Claude应用中的设备指纹模块并道歉",
+          "body": "被曝光的反欺诈测试模块“Umber Finch”在12月15–27日面向不到10%的个人账户收集机器ID、硬件序列号、VPN与安全软件状态等信息;Anthropic已停用并删除相关数据,iOS与安卓版中的类似代码也将移除。公司称未读取聊天内容,但发现者称其还记录了键鼠活动,双方说法存在分歧。",
+          "note": "欧洲用户同样可能受影响;无需操作即可删除数据,桌面版更新至最新版本即可移除代码",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+            }
+          ]
+        },
+        {
+          "title": "美众议院民主党将于2月传唤前沿AI公司CEO作证",
+          "body": "即将出任众议院能源与商业委员会主席的Frank Pallone宣布,马斯克、阿莫代、奥特曼、扎克伯格等五家前沿AI公司负责人将于明年2月出席AI安全听证。这预示新一届国会对AI行业的监管审查将明显升温。",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+            }
+          ]
+        },
+        {
+          "title": "美国芯片新法要求公布“AI模型提取攻击者名单”",
+          "body": "即将自动生效的芯片出口管制法案还要求政府公开那些通过大规模蒸馏复制美国闭源模型的中国公司名单,并可能将其列入实体清单;商务部另需在60天内出台中国企业远程租用先进芯片的许可规则。法案未直接提及开源权重模型,但分析认为可能削弱中国开源模型的国际影响力。",
+          "note": "欧洲用户使用相关开源模型不受禁止,但若模型被列名可能面临合规审视",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list"
+            }
+          ]
+        },
+        {
+          "title": "蚂蚁集团旗下Robbyant融资约8.9亿美元",
+          "body": "从蚂蚁集团分拆的具身智能公司Robbyant完成A轮融资,20多家战略与财务投资方参与,用于开发通用机器人“大脑”基础模型LingBot系列及半人形机器人R2。中国资本正持续加码与Physical Intelligence、英伟达GR00T等竞争的机器人基础模型赛道。",
+          "sources": [
+            {
+              "label": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "摩尔线程发布S180显卡,配96GB显存主打本地AI",
+          "body": "国产GPU厂商摩尔线程推出高端显卡S180,宣称性能对标RTX 5080,并配备96GB显存,便于本地运行大模型。若性能属实,这将是中国在受出口管制背景下推出的最具竞争力的消费级/工作站AI显卡之一,但价格与独立测试尚未公布。",
+          "note": "暂无欧洲上市信息",
+          "sources": [
+            {
+              "label": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+            }
+          ]
+        },
+        {
+          "title": "AMD:DeepSeek V4.1 Flash可在Ryzen AI Max PRO 400笔记本/工作站本地运行",
+          "body": "AMD演示在192GB统一内存的Ryzen AI Max+ PRO 495系统上,以Unsloth IQ2_XXS量化运行7630亿参数的DeepSeek V4.1 Flash,Engram表放在NVMe上,初步测得最高约32 token/秒,支持LM Studio、Unsloth Desktop和Lemonade。这说明前沿级开源模型正逐步可以脱离数据中心在单机上运行。",
+          "sources": [
+            {
+              "label": "AMD 博客",
+              "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "匿名AI辅助证明声称攻克朗兰兹纲领部分结论",
+          "body": "GitHub上出现一份约1800万行代码、近100GB数据的Lean形式化证明,声称在远比以往更广的情形下建立了数论与几何之间的朗兰兹对应;文件注释中提到Claude,作者身份未确认。MIT数学家Andrew Sutherland正借助AI独立核查,目前尚未发现错误,结论仍待验证。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai"
+            },
+            {
+              "label": "Scientific American",
+              "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+            }
+          ]
+        },
+        {
+          "title": "AI工具可从常规心脏CT中提前多年发现隐性炎症",
+          "body": "研究人员开发的AI工具可分析用于钙化评分的低剂量心脏CT,识别肉眼看不出的冠状动脉炎症,从而在心梗发生前数年预警高风险人群。由于依托现有常规扫描,该方法有望低成本推广到大规模筛查。",
+          "sources": [
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+            }
+          ]
+        },
+        {
+          "title": "MiniMax用AI攻击自家网络后重建安全体系",
+          "body": "MiniMax披露,其自动化AI攻击演练深入内网且速度远超预期,团队花两周多重构系统架构并实施全天候监控;公司认为传统检测手段难以应对少留痕迹的AI攻击,建议用塞满复杂程序的“蜜罐”拖住AI攻击者。结合谷歌失窃案,AI驱动的攻防正成为实验室自身的头号风险。",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
