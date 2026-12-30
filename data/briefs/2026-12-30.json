@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-30",
+  "summary": "这一天的主线是算力融资与模型“蒸馏”争议:Oracle据报借款最多160亿美元采购OpenAI自研芯片Jalapeño,《纽约时报》披露SpaceX曾用Claude的回答训练Grok,Meta首席AI官汪滔的私下讲话录音也引发风波。产品方面,阿里发布Qwen-Image-3.5,字节推出可编程世界模型SeedWorld;中印两国监管机构则同时盯上了AI智能体带来的金融风险。",
+  "highlights": [
+    "Oracle据报借款最多160亿美元,采购OpenAI自研芯片Jalapeño",
+    "纽约时报:SpaceX曾长期用Claude回答训练Grok",
+    "Meta首席AI官汪滔称AI将取代人类工作,录音曝光后道歉",
+    "阿里发布Qwen-Image-3.5,称上百次连续编辑仍能保留细节",
+    "字节推出可编程4D世界模型SeedWorld,仅限邀请",
+    "中印监管机构同时警示AI智能体带来的金融风险"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "Oracle据报借款最多160亿美元采购OpenAI自研芯片",
+          "body": "据The Information报道,Oracle正借款最高约160亿美元,用于采购OpenAI与博通联合开发的推理芯片Jalapeño并租回给OpenAI,博通同意为大部分部署融资提供担保。这说明自研芯片的落地越来越依赖芯片商和云厂商的资产负债表,贷款方也在收紧对OpenAI相关债务的条件。",
+          "note": "报道于12月29日晚(美国时间)发布,路透社未能独立核实,相关公司未确认。",
+          "sources": [
+            {
+              "label": "Reuters / WDSM",
+              "url": "https://wdsm710.com/2026/12/29/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports/"
+            },
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+            }
+          ]
+        },
+        {
+          "title": "纽约时报:SpaceX曾用Claude的回答训练Grok",
+          "body": "据报道,马斯克旗下SpaceX的工程师在一年多时间里用Anthropic模型对比并训练Grok,这违反了Anthropic的服务条款;被封禁后还曾改用个人账户和第三方渠道。事件在Anthropic交涉后停止,Anthropic现可审计SpaceX的模型使用。前沿实验室之间的“蒸馏”边界由此再次成为焦点。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+            }
+          ]
+        },
+        {
+          "title": "Meta首席AI官汪滔私下讲话录音曝光",
+          "body": "《纽约时报》披露,汪滔(Alexandr Wang)今夏在投资机构Greenoaks的活动上对创业者说,AI建公司会比人更强,科技巨头可能掏空经济,政府最终要重新分配财富。汪滔为不当措辞道歉,但称报道断章取义。这与扎克伯格“AI赋能而非取代员工”的公开说法形成反差。",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+            }
+          ]
+        },
+        {
+          "title": "中国公安部就AI辅助支付攻击提出七项防护措施",
+          "body": "公安部刑侦局在AI辅助入侵造成企业资金损失后,建议企业采取人工复核付款、设置转账限额、只允许向白名单收款方转账等七项措施。此前有报道称,攻击者进入了50多家非银支付机构关联的结算账户,单家企业损失达数千万元。",
+          "sources": [
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/"
+            }
+          ]
+        },
+        {
+          "title": "印度央行年度报告追问AI智能体出错由谁负责",
+          "body": "印度储备银行在年度银行业报告中提出:AI智能体做错事时如何追责、如何防止智能体被操纵、如何以机器速度监控其决策。配套的自愿性指引要求银行限定智能体可自主执行的任务,并明确何时必须由人介入。",
+          "sources": [
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/government/rbi-autonomous-ai-agents-banking-accountability/"
+            }
+          ]
+        },
+        {
+          "title": "字节UI-TARS智能体满分漏洞遭在野利用,npm包仍未修复",
+          "body": "UI-TARS相关的MCP服务器存在CVSS 10.0的缺失认证漏洞(CVE-2026-81735),可让攻击者以运行用户身份执行任意命令。修复只合并到GitHub,没有发布到npm,项目已归档,另一个9.6分的DNS重绑定漏洞仍未修补。在用的开发者应尽快移除相关包。",
+          "sources": [
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "阿里发布图像生成与编辑模型Qwen-Image-3.5",
+          "body": "Qwen团队称新模型更快、更听指令,上百次连续编辑后仍能保留指定区域的细节;支持最多10张参考图、透明背景输出和数十种语言的文字渲染,还带有可联网搜索的“智能体模式”。目前没有独立基准,也未开放权重。",
+          "note": "仅通过QwenCloud和阿里云百炼API提供;官方未说明欧洲/德国是否可用。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+            }
+          ]
+        },
+        {
+          "title": "字节推出可编程世界模型SeedWorld",
+          "body": "SeedWorld能根据文字、图片、视频、草图或3D形状生成带物理、长期记忆和声音的交互式4D世界,支持键鼠和自然语言实时控制。字节称,在其模拟器里训练的机器人策略迁移到真实机器人后成功率更高,说明世界模型正成为具身智能的数据来源。",
+          "note": "1.0 Preview仅向受邀企业伙伴开放,其他用户可加入候补名单。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+            }
+          ]
+        },
+        {
+          "title": "摩尔线程发布S6000 GPU与256卡训练超节点C256",
+          "body": "摩尔线程在北京开发者大会上发布MTT S6000,称AI算力是S5000的3倍;由256颗S6000组成的C256面向10万亿参数模型训练,官方称训练Kimi K3.1 Pro比英伟达Blackwell NVL72快6%。同时推出推理用的T1000和C32集群。性能数据均为厂商自述。",
+          "note": "发布于12月29日,与前一期报道的S180显卡是不同产品。",
+          "sources": [
+            {
+              "label": "AI Affairs",
+              "url": "https://www.aiaffairs.com/technology/moore-threads-256-chip-ai-training-supernode/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "NEJM AI把AI审查纳入标准同行评审流程",
+          "body": "从2027年起,NEJM AI只要求至少一位外部审稿人,编辑会常规使用AI检查稿件中的统计错误和遗漏的混杂因素;AI只能标记问题,不能给出录用建议,所有决定仍由人做出。此举针对审稿人短缺和投稿激增,也是顶级期刊首次把AI检查制度化。",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+            }
+          ]
+        },
+        {
+          "title": "华尔街日报:AI让图论猜想证明从每年1–2个增至约200个",
+          "body": "数学家Ermelinda DeLaViña维护的500多条图论猜想(多由其程序Graffiti.pc自动生成),2026年收到约200份证明和反例,往年只有一两份;报道认为增长主要来自研究者使用前沿大模型。这是AI开始批量推进“长尾”数学问题的一个具体指标。",
+          "sources": [
+            {
+              "label": "Techmeme / WSJ",
+              "url": "https://www.techmeme.com/261230/p14"
+            },
+            {
+              "label": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/wsj-ai-pushes-prof-delavias-graph-theory-proofs-from-2-a-year-to-200-in-2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
