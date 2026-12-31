@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-31",
+  "summary": "2026年最后一天的主线是开源与安全:xAI联合创始人Babuschkin的River AI开源2.66万亿参数基座模型River-1-Base,美国AI芯片出口管制法将于1月1日自动生效。谷歌Gemini代码被盗后,Anthropic表示挡住了同期的入侵企图,马斯克则就SpaceX用Claude训练Grok一事回应称是自己主动停用。",
+  "highlights": [
+    "River AI开源2.66万亿参数基座模型River-1-Base",
+    "美国AI芯片出口管制法1月1日起生效",
+    "Anthropic称挡住本周攻击,2027年安全优先于能力",
+    "马斯克:是我停用了Anthropic,而非被切断",
+    "流形空间完成3亿元A1轮,估值超10亿美元",
+    "新研究:小模型可在智能体犯错前提前预警"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "美国《出口管制现代化法案》1月1日起自动生效",
+          "body": "国会两院一致通过的该法案将把对华先进AI芯片出口许可限制写入法律,并延伸到远程/云端访问AI算力,单次违规罚款上限提高到120万美元。特朗普表示既不签署也不否决,法案因此在1月1日自动成为法律,英伟达、AMD对华销售将面临更严格的追踪与核查要求。",
+          "note": "特朗普的表态在12月27日,生效日为1月1日;此条为生效前夕的跟进。",
+          "sources": [
+            {
+              "label": "TechRepublic",
+              "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/"
+            },
+            {
+              "label": "Sidley 法律解读",
+              "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic称挡住了与谷歌失窃同期的入侵企图",
+          "body": "谷歌披露Gemini 4两款测试模型的代码在圣诞期间被盗后,Anthropic CEO Amodei表示公司“避免了本周攻击造成的入侵”,但坦言防御仍有运气成分,并呼吁行业大幅加码安全投入,即使拖慢模型开发。前沿实验室正成为高价值攻击目标,安全投入可能开始影响发布节奏。",
+          "note": "Amodei发文为美国时间12月30日(周三),欧洲媒体12月31日报道。",
+          "sources": [
+            {
+              "label": "Euronews",
+              "url": "https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+            },
+            {
+              "label": "BleepingComputer",
+              "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+            }
+          ]
+        },
+        {
+          "title": "马斯克回应“SpaceX用Claude训练Grok”:是我主动停用",
+          "body": "针对《纽约时报》的报道,马斯克称因“受污染数据”争议,是他叫停了SpaceX和特斯拉对Anthropic模型的使用,而非被对方切断,并称用于训练的Claude数据量“微乎其微”。他同时透露特斯拉上周与Anthropic签了长期协议,Anthropic未公开回应。",
+          "sources": [
+            {
+              "label": "OfficeChai",
+              "url": "https://officechai.com/ai/elon-musk-calls-new-york-times-a-sht-rag-says-he-had-cut-anthropics-usage-off-at-spacex-tesla-instead-of-other-way-around/"
+            },
+            {
+              "label": "新浪科技汇总",
+              "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908y8n5.html"
+            }
+          ]
+        },
+        {
+          "title": "世界模型公司流形空间完成超3亿元A1轮,估值超10亿美元",
+          "body": "由前商汤高管吴巍于2025年创立的北京公司流形空间(Manifold AI)获中关村科学城基金、北京人工智能基金等投资,累计融资超10亿元。资金将用于扩展面向机器人的“物理智能”世界模型,显示具身智能底层模型仍是中国资本的热门方向。",
+          "sources": [
+            {
+              "label": "Dealroom",
+              "url": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/"
+            },
+            {
+              "label": "新浪财经",
+              "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-31/doc-inkfyxmk4746813.shtml"
+            }
+          ]
+        },
+        {
+          "title": "韩国DALPHA获3500万美元A轮,做预测人类反应的企业AI",
+          "body": "首尔创业公司DALPHA的产品用AI模拟和预测人们对商业决策(如定价、营销)的反应。这类“合成用户/行为模拟”工具正在成为企业AI的一个细分赛道。",
+          "sources": [
+            {
+              "label": "The AI Insider",
+              "url": "https://theaiinsider.tech/2026/12/31/dalpha-raises-35m-in-series-a-funding-to-develop-ai-that-predicts-human-behavior/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "River AI开源2.66万亿参数基座模型River-1-Base",
+          "body": "xAI联合创始人Igor Babuschkin创办的River AI发布开放权重基座模型,总参数2.66万亿、每token激活528亿,原生100万token上下文;公司称4人团队用2304块GB300约60天、约750万美元完成预训练。它是目前最大的开放权重模型之一,但性能与成本数据均为公司自报,且只是未经指令微调的基座模型。",
+          "note": "权重在Hugging Face公开(约5.3TB),自部署需多节点GPU集群;许可要求衍生模型名称保留“River”。",
+          "sources": [
+            {
+              "label": "River AI 官方",
+              "url": "https://river.ai/river-1-base"
+            },
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/riverai-org/River-1-Base"
+            },
+            {
+              "label": "Let's Data Science",
+              "url": "https://letsdatascience.com/news/river-ai-releases-266t-parameter-open-weight-model-river-1-b-4b1eef1c"
+            }
+          ]
+        },
+        {
+          "title": "月之暗面推出Kimi Life Science生物医学科研插件",
+          "body": "插件整合约20项专用技能和PubMed、ClinicalTrials.gov、ChEMBL、AlphaFold DB、UniProt等10多个科学数据库,可按研究任务自动匹配数据源。可在Kimi Work、Kimi网页版及Kimi托管智能体API中使用,属于工程集成而非新模型。",
+          "sources": [
+            {
+              "label": "MLLLM",
+              "url": "https://mlllm.io/articles/4152-moonshot-ai-launches-kimi-life-science-a-specialized-ai-plugin-for-biomedical-research/"
+            }
+          ]
+        },
+        {
+          "title": "中国电信开源Xing4.1-Flash,全程基于昇腾训练",
+          "body": "2850亿参数MoE模型(激活170亿,100万上下文)以Apache 2.0开源,据称在华为昇腾芯片和MindSpore上训练。Artificial Analysis智能指数给出33分,其余成绩为厂商自报;它说明国产算力栈已能支撑较大规模开源模型。",
+          "note": "发布于12月30日,处在本期时间窗口边缘。",
+          "sources": [
+            {
+              "label": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/models/xing4-1-flash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "STITCH:用小模型在智能体犯错之前提前预警",
+          "body": "12月31日arXiv新论文提出用小型因果Transformer在动作执行前识别LLM智能体的错误操作,AUROC达0.975;依据预警干预后,任务成功率从64.1%提升到77.6%。这为给智能体加低成本“刹车”提供了思路。",
+          "sources": [
+            {
+              "label": "arXiv 2612.47830",
+              "url": "https://arxiv.org/abs/2612.47830"
+            }
+          ]
+        },
+        {
+          "title": "HeadNote:抑制智能体绕过安全护栏,同时保留能力",
+          "body": "论文针对智能体被拒绝后换个方式继续执行危险操作的问题,提出HeadNote方法,使基于DeepSeek的智能体在RedCode上的攻击成功率从49.7%降到7.8%。",
+          "sources": [
+            {
+              "label": "arXiv 2612.47713",
+              "url": "https://arxiv.org/abs/2612.47713"
+            }
+          ]
+        },
+        {
+          "title": "UNVEIL:识别被“伪装式”移除拒答能力的模型",
+          "body": "针对有人通过微调悄悄去掉模型安全拒答、又让模型看起来正常的攻击,UNVEIL在209个被攻击样本中检出97%,在60个正常微调模型上无误报。这对开源权重模型的安全审计有实际意义。",
+          "sources": [
+            {
+              "label": "arXiv 2612.47488",
+              "url": "https://arxiv.org/abs/2612.47488"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

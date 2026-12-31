@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2026-12-31",
+      "summary": "2026年最后一天的主线是开源与安全:xAI联合创始人Babuschkin的River AI开源2.66万亿参数基座模型River-1-Base,美国AI芯片出口管制法将于1月1日自动生效。谷歌Gemini代码被盗后,Anthropic表示挡住了同期的入侵企图,马斯克则就SpaceX用Claude训练Grok一事回应称是自己主动停用。",
+      "count": 11,
+      "lead": "美国《出口管制现代化法案》1月1日起自动生效"
+    },
+    {
       "date": "2026-12-30",
       "summary": "这一天的主线是算力融资与模型“蒸馏”争议:Oracle据报借款最多160亿美元采购OpenAI自研芯片Jalapeño,《纽约时报》披露SpaceX曾用Claude的回答训练Grok,Meta首席AI官汪滔的私下讲话录音也引发风波。产品方面,阿里发布Qwen-Image-3.5,字节推出可编程世界模型SeedWorld;中印两国监管机构则同时盯上了AI智能体带来的金融风险。",
       "count": 11,
