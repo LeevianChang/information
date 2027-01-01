@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2027-01-01",
+      "summary": "2027年第一天的主线是监管落地与隐私问题:纽约RAISE法案等多州AI法律于1月1日生效,OpenAI承认ChatGPT桌面版在关闭分析与训练开关后仍上传本地代码。模型方面,SpaceXSI开放Grok 5申请制测试;欧洲银行业因AI加速的网络攻击继续收紧在线服务,德国IONOS则宣布不参与欧盟AI超级工厂招标。",
+      "count": 10,
+      "lead": "美国多州AI法律1月1日起生效,纽约RAISE法案领衔"
+    },
+    {
       "date": "2026-12-31",
       "summary": "2026年最后一天的主线是开源与安全:xAI联合创始人Babuschkin的River AI开源2.66万亿参数基座模型River-1-Base,美国AI芯片出口管制法将于1月1日自动生效。谷歌Gemini代码被盗后,Anthropic表示挡住了同期的入侵企图,马斯克则就SpaceX用Claude训练Grok一事回应称是自己主动停用。",
       "count": 11,

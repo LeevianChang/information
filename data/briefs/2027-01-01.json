@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-01",
+  "summary": "2027年第一天的主线是监管落地与隐私问题:纽约RAISE法案等多州AI法律于1月1日生效,OpenAI承认ChatGPT桌面版在关闭分析与训练开关后仍上传本地代码。模型方面,SpaceXSI开放Grok 5申请制测试;欧洲银行业因AI加速的网络攻击继续收紧在线服务,德国IONOS则宣布不参与欧盟AI超级工厂招标。",
+  "highlights": [
+    "纽约RAISE法案等多州AI法律1月1日生效",
+    "OpenAI承认桌面版绕过隐私开关上传本地代码",
+    "SpaceXSI开放Grok 5测试,API半价",
+    "意大利CSE遭攻击后暂停网银至1月4日",
+    "德国IONOS放弃欧盟AI超级工厂招标",
+    "OpenAI智能体“张量几何”引发数学界争论"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "name": "新闻动态",
+      "items": [
+        {
+          "title": "美国多州AI法律1月1日起生效,纽约RAISE法案领衔",
+          "body": "纽约《RAISE法案》正式生效,年收入超5亿美元的前沿模型开发商须发布安全框架与透明度报告,并在72小时内向纽约金融服务局报告重大安全事件;加州AI透明度法(平台须检查并披露AI生成内容)、科罗拉多自动化决策与聊天机器人规则等也同日生效。在联邦层面仍无统一AI法的情况下,各州规则正在成为前沿实验室的实际合规底线。",
+          "sources": [
+            {
+              "label": "Newsweek",
+              "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+            },
+            {
+              "label": "Wiley Law",
+              "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT桌面版关闭隐私开关后仍上传本地代码,OpenAI承认漏洞",
+          "body": "安全公司Mooth报告,ChatGPT桌面版(含Codex)在关闭模型训练和分析开关的情况下,每轮对话仍把最多约1 MiB的未提交代码改动和未被.gitignore排除的文件明文发到OpenAI分析端点,可能包含密钥。OpenAI确认问题源自6月的一次更新,已关闭该功能并表示删除相关数据、将开展审计。",
+          "note": "受影响的是Free、Plus、Pro及未开通零数据保留的Team账户,欧洲用户同样在范围内;报告于12月31日发布",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+            },
+            {
+              "label": "DEV Community 技术分析",
+              "url": "https://dev.to/sonbyeongdae9/chatgpt-desktop-uploaded-your-uncommitted-code-with-training-and-analytics-off-inside-the-codex-7pd"
+            }
+          ]
+        },
+        {
+          "title": "欧洲银行业因AI加速的攻击收紧网银,意大利CSE停服至1月4日",
+          "body": "两周内欧洲6国至少18家银行限制了在线服务;为223家意大利银行提供IT服务的CSE在圣诞节遭攻击,约500万客户无法使用网银,服务暂停到1月4日,其CEO称攻击借助了AI。意大利政府把事件激增归因于能快速发现漏洞的智能体AI,德国汉堡的Hanseatic Bank也报告了涉及部分客户数据的事件。",
+          "note": "德国用户相关:Hanseatic Bank受影响;各国事件之间尚无官方认定的关联",
+          "sources": [
+            {
+              "label": "The Record",
+              "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+            }
+          ]
+        },
+        {
+          "title": "德国IONOS不参与欧盟AI超级工厂招标",
+          "body": "IONOS表示,招标要求以固定价格为公共部门预留算力,财务风险与预期收益“不成比例”,因此不投标,转而按现有需求在德国和欧洲扩建自有AI算力。IONOS曾与HOCHTIEF联合提交意向书,它的退出让欧盟约200亿欧元规模的超级工厂计划少了一个本土重要候选。",
+          "note": "公告发布于12月31日",
+          "sources": [
+            {
+              "label": "IONOS 公告(EQS News)",
+              "url": "https://www.eqs-news.com/news/corporate/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/8cb74b81-b06b-4d4d-ba8a-52982801fc78_en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "name": "模型与产品",
+      "items": [
+        {
+          "title": "SpaceXSI开放Grok 5测试,主打工程与编程",
+          "body": "Grok 5以申请制测试开放,支持文本和图像输入,API定价每百万输入/输出token 2/6美元,测试期半价。官方称其在SpaceX制导导航控制评测中从Grok 4.7的33.1%升至94.8%;Artificial Analysis独立测得智能指数60,低于Claude Opus 5.6的65,但任务成本更低。",
+          "note": "美国时间12月31日发布;官方未说明欧洲/德国是否开放,需在grok.com申请",
+          "sources": [
+            {
+              "label": "SpaceXSI 官方",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "label": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+            }
+          ]
+        },
+        {
+          "title": "腾讯云预告开源智能体沙箱Cube Sandbox 1.0",
+          "body": "新版本将让AI智能体的持久工作区可以暂停、并在兼容机器之间恢复,还支持快照与分支回滚;每个沙箱运行在独立内核的microVM中,裸机冷启动平均不到60毫秒。智能体需要长时间、跨步骤保留状态,这类基础设施正成为落地的关键一环。",
+          "note": "12月31日发布的预告,正式版尚未上线",
+          "sources": [
+            {
+              "label": "PR Newswire",
+              "url": "https://www.prnewswire.com/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975794.html"
+            }
+          ]
+        },
+        {
+          "title": "Meta开放Spacetimer视频“重拍”模型权重",
+          "body": "Spacetimer能对已有视频换一条虚拟机位路径和时间节奏重新生成,实现倒放、慢动作、定格后继续等效果;大版本约310亿可训练参数,另有可在单张40GB显卡上运行的Nano版。它展示了视频生成模型从“生成”走向对真实素材做可控再编辑。",
+          "note": "仅限非商业研究许可;底座权重需另行下载",
+          "sources": [
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/facebook/spacetimer"
+            },
+            {
+              "label": "arXiv 论文",
+              "url": "https://arxiv.org/html/2612.47338v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "技术与研究",
+      "items": [
+        {
+          "title": "OpenAI智能体提出“张量几何”,数学界对AI原创性争论升温",
+          "body": "据报道,OpenAI让智能体自主探索数学与计算机科学,得出一种被称为“张量几何”的方法,先用于芯片逻辑电路问题,再被套用到重要代数问题和黎曼猜想上。牛津数学家James Maynard表示这些数学看起来很陌生,相关证明是否经过独立验证尚不清楚,与Anthropic此前的黎曼猜想证明之间也存在功劳之争。",
+          "note": "报道发布于12月31日晚(UTC)",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+            }
+          ]
+        },
+        {
+          "title": "EasyMem:精确存储原始对话比复杂记忆系统更可靠",
+          "body": "论文发现,5种对话记忆系统在50次对比中有39次不如直接检索原始对话轮次;作者提出的EasyMem把原文精确存储与计算工具结合,用40亿参数的Qwen3在LoCoMo上达到81.3%、LongMemEval-S上74.6%。这提示智能体记忆设计可能“越简单越好”。",
+          "note": "12月31日提交的预印本",
+          "sources": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.50633"
+            },
+            {
+              "label": "GitHub 代码",
+              "url": "https://github.com/Beichen-Hg/EasyMem"
+            }
+          ]
+        },
+        {
+          "title": "CookedBench:大模型几乎识别不出论文表格里的造假模式",
+          "body": "研究用240张伪造和120张真实的科研数据表测试14个模型,模型对算术错误的识别率为70.8%,但对可疑数字模式只有5.4%,给出检查清单后也仅升至25.4%。在期刊开始引入AI辅助审稿之际,这说明AI目前还难以担当数据造假的把关者。",
+          "note": "预印本12月30日提交,1月1日前后受到报道",
+          "sources": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.49090"
+            },
+            {
+              "label": "GitHub 代码",
+              "url": "https://github.com/xi-xiaoran/cookedbench"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
